@@ -1,12 +1,11 @@
 <!DOCTYPE html>
-<html lang="zh-Hant" class="bg-tint v-flat">
-<head>
+<html lang="zh-Hant" class="bg-tint v-flat" style="background: rgb(254, 244, 231);"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="deck-build" content="20261121-132423">
+<meta name="deck-build" content="20261212-083639">
 <title>AI 時代，孩子要學什麼？｜賴以威</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link rel="stylesheet" href="base.css">
 <style>
 /* ---- 00_shared.css ---- */
@@ -1069,6 +1068,88 @@
 .d4c-m--pa .d4c-m__row--win .d4c-m__n{font-size:calc(8.2*var(--u));}
 .d4c-m--pa .d4c-m__row--win .d4c-m__n{font-size:calc(7*var(--u));}
 .d4c-m--pa .d4c-m__row--win .d4c-m__who{font-size:calc(2.1*var(--u));}
+/* ---- e5_aimath.css ---- */
+/* 2026-12-12 第二版（老師：第一版太 AI 感 → 改回整份的版型語言：pm-hero／pm-split／pm-fig／pm-quote／pm-foot，不用膠囊、印章、線條圖示）
+   e5- 前綴；302a 轉場、302b–d 黎曼猜想、302e–f 魔鬼的計謀、302g Ellenberg */
+
+/* 302b Alpöge */
+.e5-who{display:flex;flex-direction:column;gap:calc(0.4*var(--u));}
+
+/* 302c 黎曼猜想有多難：高斯數質數 */
+.e5-gs{flex:1;min-height:0;display:grid;grid-template-columns:23% 1fr;gap:calc(3.6*var(--u));align-items:center;}
+.e5-gs .pm-fig{height:calc(27*var(--u));}
+.e5-gs__r{display:flex;flex-direction:column;gap:calc(1.1*var(--u));min-width:0;}
+.e5-gs__r .pm-lead{font-size:calc(2.4*var(--u));}
+.e5-bars{display:grid;grid-template-columns:repeat(10,1fr);gap:calc(0.8*var(--u));align-items:end;height:calc(10.5*var(--u));border-bottom:2px solid var(--label-gray);}
+.e5-bars__c{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:calc(0.4*var(--u));}
+.e5-bars__v{font-size:calc(1.6*var(--u));font-weight:700;color:var(--green-dark);line-height:1;}
+.e5-bars__b{display:block;flex:none;width:100%;background:var(--green-primary);border-radius:calc(0.3*var(--u)) calc(0.3*var(--u)) 0 0;}
+.e5-bars__x{display:grid;grid-template-columns:repeat(10,1fr);gap:calc(0.8*var(--u));margin-top:calc(0.5*var(--u));font-size:calc(1.4*var(--u));color:var(--ink);text-align:center;white-space:nowrap;}
+.e5-rh{display:flex;align-items:center;gap:calc(2.4*var(--u));border-top:3px solid var(--green-primary);padding-top:calc(1*var(--u));}
+.e5-rh .pm-text{line-height:1.5;}
+.e5-rh .pm-num{font-size:calc(5*var(--u));}
+
+/* 302d Masullo：滿版小船 */
+.e5-boat .pm-fb__img{object-position:50% 100%;}
+.e5-boat__top{position:absolute;left:var(--edge-x);top:calc(9*var(--u));width:60%;z-index:2;display:flex;flex-direction:column;gap:calc(1.8*var(--u));}
+.e5-boat__who{display:flex;align-items:center;gap:calc(1.6*var(--u));}
+.e5-boat__who .pm-face{width:calc(7*var(--u));}
+.e5-boat__name{font-size:calc(3*var(--u));font-weight:700;color:var(--green-dark);line-height:1.2;}
+.e5-boat__name small{display:block;font-size:calc(1.8*var(--u));font-weight:500;color:var(--mid-gray);margin-top:calc(0.3*var(--u));}
+.e5-boat .pm-quote{font-size:calc(2.5*var(--u));}
+.e5-boat__sea{position:absolute;left:var(--edge-x);bottom:calc(6.2*var(--u));width:50%;z-index:2;color:#fff;}
+.e5-boat__sea b{display:block;font-size:calc(2.7*var(--u));font-weight:700;line-height:1.5;}
+.e5-boat__sea span{display:block;font-size:calc(1.7*var(--u));color:var(--vi-light-green);margin-top:calc(0.6*var(--u));}
+.e5-boat .page-label{position:absolute;z-index:2;}
+
+/* 302e／302f 魔鬼的計謀 */
+.e5-tiles{display:grid;grid-template-columns:repeat(10,1fr);gap:calc(1.2*var(--u));}
+.e5-tile{display:flex;flex-direction:column;align-items:center;gap:calc(0.8*var(--u));}
+.e5-tile i{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:1;background:var(--paper);border-radius:var(--radius-md);box-shadow:var(--shadow-card);}
+.e5-tile img{width:64%;height:64%;object-fit:contain;}
+.e5-tile--zero i{background:transparent;box-shadow:none;border:2px dashed var(--label-gray);}
+.e5-tile b{font-size:calc(2.6*var(--u));font-weight:700;color:var(--green-primary);line-height:1;}
+.e5-ask{margin-top:calc(3.6*var(--u));text-align:center;font-size:calc(3.6*var(--u));font-weight:700;color:var(--ink);line-height:1.45;}
+.e5-ask b{color:var(--green-primary);}
+
+.e5-cut{flex:1;min-height:0;display:grid;grid-template-columns:auto auto auto 1fr;gap:calc(3*var(--u));align-items:center;}
+.e5-cut__whole{display:flex;flex-direction:column;align-items:center;gap:calc(1*var(--u));}
+.e5-cut__whole i{display:block;width:calc(18*var(--u));aspect-ratio:1;background:var(--paper) url("assets/el-glyph-5-sq.png") center/100% no-repeat;border-radius:var(--radius-md);box-shadow:var(--shadow-card);}
+.e5-cut__whole b,.e5-cut__lab{font-size:calc(2.2*var(--u));font-weight:700;color:var(--green-primary);}
+.e5-cut__arrow{font-size:calc(4*var(--u));color:var(--label-gray);line-height:1;}
+.e5-cut__wrap{display:flex;flex-direction:column;align-items:center;gap:calc(1*var(--u));}
+.e5-cut__grid{display:grid;grid-template-columns:repeat(3,calc(6*var(--u)));gap:calc(1.1*var(--u));}
+.e5-cut__grid i{position:relative;display:block;width:calc(6*var(--u));height:calc(6*var(--u));background-color:var(--paper);background-image:url("assets/el-glyph-5-sq.png");background-size:calc(18*var(--u)) calc(18*var(--u));background-repeat:no-repeat;border-radius:calc(0.3*var(--u));box-shadow:var(--shadow-card);font-style:normal;}
+.e5-cut__grid i span{position:absolute;right:calc(-0.6*var(--u));bottom:calc(-0.6*var(--u));width:calc(2.4*var(--u));height:calc(2.4*var(--u));border-radius:50%;background:#fff;border:2px solid var(--alert);display:flex;align-items:center;justify-content:center;font-size:calc(1.4*var(--u));font-weight:700;color:var(--alert);font-family:'Nunito Sans',sans-serif;line-height:1;z-index:1;}
+.e5-cut__r{display:flex;flex-direction:column;gap:calc(1.6*var(--u));min-width:0;}
+
+/* 32／37 人物頁：照片收小、字欄放寬（老師 12/12：圖太大，字一直換行） */
+.e5-pr{flex:1;min-height:0;display:grid;grid-template-columns:calc(28*var(--u)) 1fr;gap:calc(4.4*var(--u));align-items:center;}
+.e5-pr__pic{width:100%;aspect-ratio:1;border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-elevated);background:var(--paper-warm);}
+.e5-pr__pic--tall{aspect-ratio:4/5;}
+.e5-pr__pic img{display:block;width:100%;height:100%;object-fit:cover;}
+.e5-pr__r{display:flex;flex-direction:column;gap:calc(2.2*var(--u));min-width:0;}
+.e5-pr .pm-quote{font-size:calc(2.6*var(--u));}
+.e5-pr .pm-foot{margin-top:0;font-size:calc(2.4*var(--u));}
+.e5-role{font-size:calc(2.1*var(--u));font-weight:500;color:var(--ink);margin-top:calc(0.4*var(--u));}
+.e5-ink{color:var(--ink)!important;}
+.e5-el__head{display:flex;align-items:center;justify-content:space-between;gap:calc(2*var(--u));}
+.e5-el__books{display:flex;gap:calc(0.8*var(--u));flex:none;}
+.e5-el__books img{display:block;height:calc(11*var(--u));width:auto;box-shadow:var(--shadow-elevated);}
+
+/* 35 魔鬼的計謀：流配地劇照當背景，不淡化（老師 12/12）；標題改白字、提問放進色塊 */
+.e5-devbg__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;}
+.e5-devbg__veil{display:none;}
+.e5-devbg .slide-frame,.e5-devbg .page-label,.e5-devbg .brand-footer{z-index:1;}
+.e5-devbg .slide-frame{position:absolute;}
+.e5-devbg .pm-hero{color:#fff;border-top-color:var(--vi-yellow);text-shadow:0 calc(0.15*var(--u)) calc(0.8*var(--u)) rgba(0,0,0,.6);}
+.e5-devbg .page-label,.e5-devbg .page-label span{color:rgba(255,255,255,.85);}
+.e5-devbg .page-label__bar{background:rgba(255,255,255,.5);}
+.e5-devbg .brand-footer .brand-logo{color:rgba(255,255,255,.75);}
+.e5-devbg .e5-tile b{color:var(--vi-yellow);text-shadow:0 0 calc(0.6*var(--u)) rgba(0,0,0,.7);}
+.e5-devbg .e5-tile--zero i{border-color:rgba(255,255,255,.8);}
+.e5-devbg .e5-ask{align-self:center;background:var(--green-dark);color:#fff;border-radius:var(--radius-md);padding:calc(1.6*var(--u)) calc(4*var(--u));box-shadow:var(--shadow-elevated);}
+.e5-devbg .e5-ask b{color:var(--vi-yellow);}
 /* ---- p4.css ---- */
 /* ===== 第四章後半（驗算與沒有標準答案／陪讀對決／收尾）專屬，class 前綴 p4- ===== */
 
@@ -1446,19 +1527,19 @@
 .v-flat .r1-svo__fig{flex:none;}
 </style>
 </head>
-<body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="nl-logo" viewBox="0 0 162.16 45.83"><g id="c"><path d="M45.83,22.92c0-3.53-2.56-6.46-5.93-7.03.32-.45.59-.93.79-1.43.35-.86.52-1.77.52-2.69,0-.23-.01-.46-.03-.68-.04-.46-.13-.91-.26-1.35-.33-1.1-.93-2.15-1.8-3.02-1.4-1.4-3.22-2.09-5.05-2.09-1.45,0-2.89.44-4.12,1.32,0,0,0,0,0,0-.58-3.37-3.5-5.93-7.03-5.93s-6.46,2.56-7.03,5.93c-.45-.32-.93-.59-1.43-.79-.86-.35-1.77-.52-2.69-.52-.46,0-.91.04-1.36.13-1.35.26-2.64.92-3.69,1.96-2.5,2.5-2.75,6.38-.78,9.17-3.37.58-5.93,3.5-5.93,7.03s2.56,6.46,5.93,7.03c-.32.45-.59.93-.79,1.43-.09.22-.16.43-.23.65-.13.44-.22.89-.26,1.35-.02.23-.03.46-.03.68,0,1.83.7,3.66,2.09,5.05.83.83,1.81,1.4,2.85,1.74.1.03.2.06.3.09.37.1.75.18,1.13.22.26.03.51.05.77.05s.53-.02.8-.05c.34-.04.68-.1,1.02-.19.15-.04.3-.08.45-.13.65-.22,1.28-.53,1.85-.93.58,3.36,3.5,5.93,7.03,5.93s6.46-2.56,7.03-5.93c0,0,0,0,0,0,1.23.87,2.67,1.31,4.12,1.31,1.83,0,3.66-.7,5.05-2.09,2.5-2.5,2.75-6.38.78-9.17,3.37-.58,5.93-3.5,5.93-7.03ZM16.31,38.61c-1.21,1.21-2.83,1.88-4.54,1.88s-3.33-.67-4.54-1.88c-1.21-1.21-1.88-2.83-1.88-4.54,0-1.48.5-2.89,1.42-4.03.13,0,.26.02.39.02,2.11,0,4.01-.92,5.31-2.38,1.45.16,2.8.79,3.85,1.84,1.21,1.21,1.88,2.83,1.88,4.54s-.67,3.33-1.88,4.54ZM40.49,34.07c0,1.72-.67,3.33-1.88,4.54-1.21,1.21-2.83,1.88-4.54,1.88s-3.31-.66-4.52-1.86l-.02-.02-15.25-15.25c0-.15.02-.29.02-.44,0-3.95-3.2-7.15-7.15-7.15-.13,0-.26.01-.39.02-.92-1.14-1.42-2.54-1.42-4.03,0-1.72.67-3.33,1.88-4.54,1.21-1.21,2.83-1.88,4.54-1.88s3.31.66,4.53,1.86l.03.04.02.02,15.22,15.22c0,.15-.02.29-.02.44,0,3.95,3.2,7.15,7.15,7.15.13,0,.26-.01.39-.02.92,1.14,1.42,2.54,1.42,4.03ZM39.07,15.79c-.13,0-.26-.02-.39-.02-2.11,0-4.01.92-5.31,2.38-1.45-.16-2.8-.79-3.85-1.84-1.21-1.21-1.88-2.83-1.88-4.54s.67-3.33,1.88-4.54,2.83-1.88,4.54-1.88,3.33.67,4.54,1.88,1.88,2.83,1.88,4.54c0,1.48-.5,2.89-1.42,4.03Z" style="fill:var(--logo-mark,currentColor)" stroke-width="0"/>
-<g class="nl-mark-color"><path style="fill:var(--logo-peach,transparent)" d="M 38.68 30.06 L 7.15 30.06 L 7.15 15.77 L 38.68 15.77 Z M 38.68 30.06 "/>
-<path style="fill:var(--logo-peach,transparent)" d="M 30.06 38.68 L 15.77 38.68 L 15.77 7.15 L 30.06 7.15 Z M 30.06 38.68 "/>
-<path style="fill:var(--logo-peach,transparent)" d="M 22.92 14.29 C 26.86 14.29 30.06 11.09 30.06 7.15 C 30.06 3.20 26.86 0.00 22.92 0.00 C 18.97 0.00 15.77 3.20 15.77 7.15 C 15.77 11.09 18.97 14.29 22.92 14.29 "/>
-<path style="fill:var(--logo-peach,transparent)" d="M 22.92 45.83 C 26.86 45.83 30.06 42.63 30.06 38.68 C 30.06 34.74 26.86 31.54 22.92 31.54 C 18.97 31.54 15.77 34.74 15.77 38.68 C 15.77 42.63 18.97 45.83 22.92 45.83 "/>
-<path style="fill:var(--logo-green,transparent)" d="M 29.01 39.11 L 6.71 16.82 L 16.82 6.71 L 39.12 29.01 Z M 29.01 39.11 "/>
-<path style="fill:var(--logo-green,transparent)" d="M 16.82 16.82 C 19.61 14.02 19.61 9.50 16.82 6.71 C 14.03 3.92 9.50 3.92 6.71 6.71 C 3.92 9.50 3.92 14.02 6.71 16.82 C 9.50 19.61 14.03 19.61 16.82 16.82 "/>
-<path style="fill:var(--logo-green,transparent)" d="M 39.12 39.11 C 41.91 36.32 41.91 31.80 39.12 29.01 C 36.33 26.22 31.81 26.22 29.01 29.01 C 26.22 31.80 26.22 36.32 29.01 39.11 C 31.81 41.91 36.33 41.91 39.12 39.11 "/>
-<path style="fill:var(--logo-green,transparent)" d="M 29.01 16.82 C 31.81 19.61 36.33 19.61 39.12 16.82 C 41.91 14.02 41.91 9.50 39.12 6.71 C 36.33 3.92 31.81 3.92 29.01 6.71 C 26.22 9.50 26.22 14.02 29.01 16.82 "/>
-<path style="fill:var(--logo-green,transparent)" d="M 6.71 39.11 C 9.50 41.91 14.03 41.91 16.82 39.11 C 19.61 36.32 19.61 31.80 16.82 29.01 C 14.03 26.22 9.50 26.22 6.71 29.01 C 3.92 31.80 3.92 36.32 6.71 39.11 "/>
-<path style="fill:var(--logo-peach,transparent)" d="M 14.29 22.92 C 14.29 18.97 11.09 15.77 7.15 15.77 C 3.20 15.77 0.00 18.97 0.00 22.92 C 0.00 26.86 3.20 30.06 7.15 30.06 C 11.09 30.06 14.29 26.86 14.29 22.92 "/>
-<path style="fill:var(--logo-peach,transparent)" d="M 45.83 22.92 C 45.83 18.97 42.63 15.77 38.68 15.77 C 34.74 15.77 31.54 18.97 31.54 22.92 C 31.54 26.86 34.74 30.06 38.68 30.06 C 42.63 30.06 45.83 26.86 45.83 22.92 "/></g><path d="M59.1,17.51h5.55v1.13h-1.86c-.47.85-.98,1.57-1.54,2.13.91.35,1.83.72,2.74,1.11l-.74,1.2c-1.03-.49-2.07-.95-3.12-1.38-.08.04-.15.08-.23.14-1.27.72-2.95,1.13-5.06,1.22l-.34-1.32c1.67.01,3.04-.2,4.11-.64-.89-.34-1.78-.65-2.68-.93.41-.49.78-1,1.12-1.53h-2.43v-1.13h3.1c.21-.39.41-.79.59-1.2h-3.19v-3.49h3.78v-.97h-3.44v-2.25h-.91v-1.05h.91v-2.35h3.44v-1.05h1.33v1.05h3.44v2.35h1.2v1.05h-1.2v2.25h-3.44v.97h3.8v3.49h-4.26c-.21.43-.44.83-.67,1.2ZM58.89,13.86h-2.49v1.4h2.49v-1.4ZM56.72,8.54h2.17v-1.3h-2.17v1.3ZM58.89,9.59h-2.17v1.2h2.17v-1.2ZM61.4,18.63h-3c-.23.32-.46.63-.68.93.73.23,1.48.48,2.22.74.53-.44,1.02-1,1.46-1.67ZM60.22,8.54h2.17v-1.3h-2.17v1.3ZM62.39,9.59h-2.17v1.2h2.17v-1.2ZM62.73,13.86h-2.51v1.4h2.51v-1.4ZM64.12,12.91c1.37-1.8,2.31-4.42,2.83-7.86l1.39.1c-.19,1.05-.41,2.03-.65,2.93h4.54v1.42h-1.12v1.59c0,2.81-.61,5.32-1.84,7.53.75,1.14,1.76,2.26,3.02,3.38l-1.03,1.09c-1.12-1.07-2.04-2.14-2.78-3.2-.81,1.16-1.81,2.24-3,3.22l-.95-1.18c1.29-1,2.35-2.11,3.16-3.36-.2-.38-.38-.75-.53-1.13-.52-1.25-.91-2.88-1.16-4.89-.29.56-.61,1.07-.95,1.53l-.93-1.16ZM68.47,17.2c.9-1.81,1.35-3.85,1.35-6.11v-1.59h-2.57c-.1.31-.2.61-.3.89.27,2.86.74,5.04,1.41,6.56.04.09.08.17.11.25Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"/><path d="M80.03,7.13h9.2v-1.98h1.37v1.98h3.95v1.26h-3.95c.03,2.39.12,4.44.29,6.13,1.17-1.22,2.03-2.63,2.59-4.23l1.18.52c-.7,2.1-1.88,3.91-3.54,5.45.09.57.18,1.08.29,1.53.53,2.28,1.03,3.41,1.5,3.41.37,0,.72-1,1.06-3.01l1.05,1.01c-.51,2.48-1.21,3.73-2.11,3.73-1.08,0-1.97-1.43-2.66-4.29-.11-.44-.22-.91-.3-1.4-.38.28-.79.56-1.22.83l-.91-1.14c.67-.4,1.29-.83,1.86-1.3-.28-2.08-.43-4.5-.44-7.26h-9.2v2.87c0,2.3-.58,4.44-1.73,6.4l-1.16-.83c1.01-1.71,1.52-3.56,1.52-5.57v-4.13h1.37ZM78,22.2c.48-1.24.83-2.52,1.05-3.84l1.24.19c-.19,1.36-.52,2.66-.99,3.92l-1.29-.27ZM81.08,9.77h6.98v1.2h-6.98v-1.2ZM81.08,21.08v-2.99h1.37v2.89c0,.34.17.5.51.5h2.28c.42,0,.63-.21.63-.62v-1.4l1.25.35v1.26c0,1.15-.52,1.73-1.56,1.73h-2.93c-1.04,0-1.56-.58-1.56-1.73ZM82.69,12.23h4.89v4.15h-6.14v-4.15h1.25ZM86.32,13.4h-3.63v1.82h3.63v-1.82ZM82.94,17.45l1.03-.66c.65.67,1.2,1.35,1.67,2.04l-1.1.66c-.41-.66-.94-1.34-1.6-2.04ZM87.41,18.44l1.2-.27c.56,1.27,1,2.49,1.31,3.67l-1.29.25c-.24-1.14-.65-2.35-1.22-3.65ZM91.48,5.65l.95-.58c.53.48.98.94,1.35,1.4l-1.03.64c-.28-.41-.7-.9-1.27-1.45Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"/><path d="M100.01,23.08l-.4-1.22c2.33-.14,4.58-.45,6.73-.91l.57,1.07c-2.21.53-4.51.89-6.9,1.07ZM114.08,13.3h-11.31v-2h-3.06v-1.07h3.06v-1.92h11.31v1.92h3.08v1.07h-3.08v2ZM115.26,7.42h-13.69v1.88h-1.39v-3.01h7.49c-.06-.41-.17-.85-.3-1.32l1.39-.1c.14.49.24.96.3,1.42h7.59v3.07h-1.39v-1.94ZM103.28,14.09h11.71v6.65h-13.1v-6.65h1.39ZM103.28,16.03h10.33v-.97h-10.33v.97ZM103.28,17.91h10.33v-.97h-10.33v.97ZM113.61,18.83h-10.33v.95h10.33v-.95ZM107.83,10.23v-.95h-3.69v.95h3.69ZM107.83,12.33v-1.03h-3.69v1.03h3.69ZM109.14,9.28v.95h3.57v-.95h-3.57ZM109.14,11.3v1.03h3.57v-1.03h-3.57ZM110.05,22.03l.61-.95c2,.15,4.24.46,6.71.91l-.61,1.2c-2.29-.52-4.53-.91-6.71-1.16Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"/><path d="M123.25,17.33c-.11,1.77-.27,3.53-.46,5.26l-.82-.08c.21-2.07.39-3.81.51-5.22l.76.04ZM122.7,14.75V5.83h6.39v1.18h-2.21v1.84h1.92v1.14h-1.92v1.77h1.92v1.14h-1.92v1.84h2.24v3.41c0,1.45-.04,2.45-.11,3.01-.06.62-.28,1.07-.65,1.36-.34.28-.94.43-1.79.43h-1.1l-.34-1.36h1.33c.48,0,.82-.09,1.03-.27.19-.15.31-.45.36-.87.05-.45.08-1.29.08-2.5v-2.02h-5.23v-1.18ZM124.43,17.22c.1,1.59.18,3.18.23,4.75l-.74.04c-.05-1.87-.11-3.45-.17-4.73l.69-.06ZM125.7,8.85v-1.84h-1.77v1.84h1.77ZM125.7,10h-1.77v1.77h1.77v-1.77ZM123.93,12.91v1.84h1.77v-1.84h-1.77ZM125.74,17.02c.16,1.22.32,2.42.46,3.63l-.74.08c-.14-1.42-.27-2.62-.38-3.59l.67-.12ZM127.03,16.87c.22.98.41,1.97.59,2.95l-.67.12c-.18-1.15-.34-2.12-.49-2.91l.57-.16ZM132.39,19.12c.63.5,1.21,1.05,1.73,1.65l-.87,1.01c-.39-.54-.82-1.05-1.27-1.53-.47,1.02-1.16,1.97-2.07,2.85l-1.03-.87c1.51-1.33,2.4-2.9,2.68-4.71l1.12.27c-.05.47-.15.91-.29,1.34ZM137.49,10.66h-5.95v-1.03c-.52.4-1.06.77-1.63,1.11l-.91-1.11c2.23-1.2,4.01-2.79,5.34-4.77l1.31.41c-.14.21-.29.41-.44.62,1.47,1.44,3.08,2.6,4.83,3.49l-.82,1.2c-.6-.34-1.17-.7-1.73-1.11v1.18ZM133.91,12.19v5.12h-3.9v-5.12h3.9ZM131.12,13.45v2.6h1.69v-2.6h-1.69ZM131.82,9.42h5.59c-1.07-.75-2.05-1.6-2.95-2.56-.8.94-1.68,1.8-2.64,2.56ZM137.22,19.39c1,.75,1.92,1.6,2.76,2.54l-.89,1.05c-.7-.91-1.47-1.74-2.32-2.5-.48.96-1.16,1.85-2.03,2.68l-1.01-.87c1.53-1.35,2.45-2.94,2.76-4.77l1.1.29c-.08.54-.2,1.07-.36,1.59ZM138.99,12.19v5.12h-3.86v-5.12h3.86ZM136.23,13.45v2.6h1.65v-2.6h-1.65Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"/><path d="M147.6,10.04h11.9v1.34h-6.96c-1.2,1.07-2.3,1.95-3.29,2.62,2.52-.1,5.31-.19,8.37-.27-.47-.44-.99-.89-1.56-1.36l1.03-.74c1.61,1.28,2.98,2.54,4.11,3.76l-1.16.83c-.33-.41-.72-.85-1.16-1.3-1.62.03-3.19.06-4.7.1v2.35h6.96v1.3h-6.96v2.23h7.95v1.4h-17.21v-1.4h7.83v-2.23h-6.81v-1.3h6.81v-2.29c-2.02.08-3.93.18-5.74.31l-.27-1.3c.68-.25,1.48-.73,2.4-1.45.52-.41,1.02-.83,1.5-1.26h-3.04v-1.34ZM160.21,8.41h-13.44v2.68h-1.41v-4.05h7.49c-.1-.56-.24-1.14-.42-1.77l1.41-.12c.15.65.28,1.27.38,1.88h7.4v4.05h-1.41v-2.68Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"/><path d="M56.02,32.13h1.88l3.7,5.97h.02v-5.97h1.42v7.97h-1.8l-3.78-6.16h-.02v6.16h-1.42v-7.97Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"/><path d="M73.01,37.17c0,.48-.08.91-.25,1.3-.17.39-.39.71-.68.99-.29.27-.62.48-1.01.62s-.81.22-1.27.22-.88-.07-1.27-.22c-.39-.15-.73-.35-1.02-.62-.29-.27-.51-.6-.68-.99-.16-.39-.24-.82-.24-1.3v-5.04h1.42v4.99c0,.23.03.46.09.69.06.23.16.43.3.61.14.18.32.33.55.44.23.11.51.17.85.17s.62-.06.85-.17c.23-.11.41-.26.55-.44.14-.18.24-.38.3-.61.06-.23.09-.46.09-.69v-4.99h1.42v5.04Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"/><path d="M76.56,32.13h2.22l2.07,5.66h.03l2.05-5.66h2.23v7.97h-1.41v-6.41h-.02l-2.42,6.41h-.99l-2.39-6.41h-.02v6.41h-1.35v-7.97Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"/><path d="M88.77,32.13h5.28v1.24h-3.86v2.03h3.66v1.19h-3.66v2.25h4.06v1.26h-5.48v-7.97Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"/><path d="M97.5,32.13h2.77c.38,0,.74.04,1.09.12.35.08.67.21.94.39.27.18.49.42.66.71.16.29.25.65.25,1.07,0,.58-.16,1.05-.49,1.41-.33.36-.77.61-1.33.74l2.13,3.54h-1.71l-1.85-3.38h-1.04v3.38h-1.42v-7.97ZM100.08,35.56c.2,0,.41-.01.61-.04.2-.03.38-.09.55-.17.16-.08.29-.2.4-.35.11-.15.16-.35.16-.59,0-.22-.05-.4-.15-.53s-.22-.25-.37-.33c-.15-.08-.32-.14-.51-.17-.19-.03-.38-.04-.56-.04h-1.28v2.24h1.16Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"/><path d="M108.94,32.13h1.23l3.43,7.97h-1.62l-.74-1.82h-3.46l-.72,1.82h-1.59l3.47-7.97ZM110.74,37.06l-1.23-3.24-1.25,3.24h2.48Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"/><path d="M121.79,33.99c-.21-.29-.48-.49-.82-.62-.34-.13-.67-.2-.99-.2-.41,0-.79.07-1.13.22-.34.15-.63.36-.87.62-.24.26-.43.57-.56.92-.13.35-.2.74-.2,1.15,0,.44.06.83.19,1.19.13.36.31.67.55.93.24.26.52.46.85.6.33.14.7.21,1.11.21s.81-.08,1.14-.25c.33-.17.6-.39.8-.67l1.14.8c-.35.44-.78.79-1.29,1.03-.51.24-1.11.37-1.79.37-.62,0-1.19-.1-1.72-.31-.52-.21-.97-.5-1.35-.87-.37-.37-.67-.81-.88-1.33-.21-.51-.31-1.08-.31-1.71s.11-1.21.33-1.73c.22-.51.53-.95.91-1.31.39-.36.84-.64,1.37-.83.53-.19,1.1-.29,1.71-.29.25,0,.52.02.8.07.28.05.54.12.8.23.26.1.5.23.72.38s.42.33.57.54l-1.08.86Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"/><path d="M127.52,36.64l-2.99-4.51h1.73l2,3.36,2.03-3.36h1.64l-2.99,4.51v3.46h-1.42v-3.46Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"/><path d="M138.86,32.13h1.42v6.71h3.39v1.26h-4.81v-7.97Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"/><path d="M148.97,32.13h1.23l3.43,7.97h-1.62l-.74-1.82h-3.46l-.72,1.82h-1.59l3.47-7.97ZM150.77,37.06l-1.23-3.24-1.25,3.24h2.48Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"/><path d="M156.28,32.13h3.11c.3,0,.6.04.89.11.29.07.55.19.78.35.23.16.41.37.56.62.14.26.21.56.21.92,0,.45-.13.82-.38,1.11-.25.29-.59.5-1,.63v.02c.5.07.91.26,1.24.59s.48.75.48,1.29c0,.44-.09.8-.26,1.1-.17.3-.4.53-.68.71-.28.18-.6.31-.97.39-.36.08-.73.12-1.11.12h-2.87v-7.97ZM157.7,35.37h1.26c.47,0,.83-.09,1.08-.28.25-.19.37-.45.37-.8s-.13-.62-.38-.77c-.26-.15-.65-.23-1.19-.23h-1.14v2.07ZM157.7,38.9h1.27c.18,0,.38-.01.59-.04.21-.03.4-.08.58-.16.18-.08.32-.2.44-.36.12-.16.17-.37.17-.63,0-.42-.14-.71-.43-.88-.29-.17-.72-.25-1.29-.25h-1.33v2.32Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"/></g></symbol></svg>
+<body style="background: rgb(254, 244, 231);">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="nl-logo" viewBox="0 0 162.16 45.83"><g id="c"><path d="M45.83,22.92c0-3.53-2.56-6.46-5.93-7.03.32-.45.59-.93.79-1.43.35-.86.52-1.77.52-2.69,0-.23-.01-.46-.03-.68-.04-.46-.13-.91-.26-1.35-.33-1.1-.93-2.15-1.8-3.02-1.4-1.4-3.22-2.09-5.05-2.09-1.45,0-2.89.44-4.12,1.32,0,0,0,0,0,0-.58-3.37-3.5-5.93-7.03-5.93s-6.46,2.56-7.03,5.93c-.45-.32-.93-.59-1.43-.79-.86-.35-1.77-.52-2.69-.52-.46,0-.91.04-1.36.13-1.35.26-2.64.92-3.69,1.96-2.5,2.5-2.75,6.38-.78,9.17-3.37.58-5.93,3.5-5.93,7.03s2.56,6.46,5.93,7.03c-.32.45-.59.93-.79,1.43-.09.22-.16.43-.23.65-.13.44-.22.89-.26,1.35-.02.23-.03.46-.03.68,0,1.83.7,3.66,2.09,5.05.83.83,1.81,1.4,2.85,1.74.1.03.2.06.3.09.37.1.75.18,1.13.22.26.03.51.05.77.05s.53-.02.8-.05c.34-.04.68-.1,1.02-.19.15-.04.3-.08.45-.13.65-.22,1.28-.53,1.85-.93.58,3.36,3.5,5.93,7.03,5.93s6.46-2.56,7.03-5.93c0,0,0,0,0,0,1.23.87,2.67,1.31,4.12,1.31,1.83,0,3.66-.7,5.05-2.09,2.5-2.5,2.75-6.38.78-9.17,3.37-.58,5.93-3.5,5.93-7.03ZM16.31,38.61c-1.21,1.21-2.83,1.88-4.54,1.88s-3.33-.67-4.54-1.88c-1.21-1.21-1.88-2.83-1.88-4.54,0-1.48.5-2.89,1.42-4.03.13,0,.26.02.39.02,2.11,0,4.01-.92,5.31-2.38,1.45.16,2.8.79,3.85,1.84,1.21,1.21,1.88,2.83,1.88,4.54s-.67,3.33-1.88,4.54ZM40.49,34.07c0,1.72-.67,3.33-1.88,4.54-1.21,1.21-2.83,1.88-4.54,1.88s-3.31-.66-4.52-1.86l-.02-.02-15.25-15.25c0-.15.02-.29.02-.44,0-3.95-3.2-7.15-7.15-7.15-.13,0-.26.01-.39.02-.92-1.14-1.42-2.54-1.42-4.03,0-1.72.67-3.33,1.88-4.54,1.21-1.21,2.83-1.88,4.54-1.88s3.31.66,4.53,1.86l.03.04.02.02,15.22,15.22c0,.15-.02.29-.02.44,0,3.95,3.2,7.15,7.15,7.15.13,0,.26-.01.39-.02.92,1.14,1.42,2.54,1.42,4.03ZM39.07,15.79c-.13,0-.26-.02-.39-.02-2.11,0-4.01.92-5.31,2.38-1.45-.16-2.8-.79-3.85-1.84-1.21-1.21-1.88-2.83-1.88-4.54s.67-3.33,1.88-4.54,2.83-1.88,4.54-1.88,3.33.67,4.54,1.88,1.88,2.83,1.88,4.54c0,1.48-.5,2.89-1.42,4.03Z" style="fill:var(--logo-mark,currentColor)" stroke-width="0"></path>
+<g class="nl-mark-color"><path style="fill:var(--logo-peach,transparent)" d="M 38.68 30.06 L 7.15 30.06 L 7.15 15.77 L 38.68 15.77 Z M 38.68 30.06 "></path>
+<path style="fill:var(--logo-peach,transparent)" d="M 30.06 38.68 L 15.77 38.68 L 15.77 7.15 L 30.06 7.15 Z M 30.06 38.68 "></path>
+<path style="fill:var(--logo-peach,transparent)" d="M 22.92 14.29 C 26.86 14.29 30.06 11.09 30.06 7.15 C 30.06 3.20 26.86 0.00 22.92 0.00 C 18.97 0.00 15.77 3.20 15.77 7.15 C 15.77 11.09 18.97 14.29 22.92 14.29 "></path>
+<path style="fill:var(--logo-peach,transparent)" d="M 22.92 45.83 C 26.86 45.83 30.06 42.63 30.06 38.68 C 30.06 34.74 26.86 31.54 22.92 31.54 C 18.97 31.54 15.77 34.74 15.77 38.68 C 15.77 42.63 18.97 45.83 22.92 45.83 "></path>
+<path style="fill:var(--logo-green,transparent)" d="M 29.01 39.11 L 6.71 16.82 L 16.82 6.71 L 39.12 29.01 Z M 29.01 39.11 "></path>
+<path style="fill:var(--logo-green,transparent)" d="M 16.82 16.82 C 19.61 14.02 19.61 9.50 16.82 6.71 C 14.03 3.92 9.50 3.92 6.71 6.71 C 3.92 9.50 3.92 14.02 6.71 16.82 C 9.50 19.61 14.03 19.61 16.82 16.82 "></path>
+<path style="fill:var(--logo-green,transparent)" d="M 39.12 39.11 C 41.91 36.32 41.91 31.80 39.12 29.01 C 36.33 26.22 31.81 26.22 29.01 29.01 C 26.22 31.80 26.22 36.32 29.01 39.11 C 31.81 41.91 36.33 41.91 39.12 39.11 "></path>
+<path style="fill:var(--logo-green,transparent)" d="M 29.01 16.82 C 31.81 19.61 36.33 19.61 39.12 16.82 C 41.91 14.02 41.91 9.50 39.12 6.71 C 36.33 3.92 31.81 3.92 29.01 6.71 C 26.22 9.50 26.22 14.02 29.01 16.82 "></path>
+<path style="fill:var(--logo-green,transparent)" d="M 6.71 39.11 C 9.50 41.91 14.03 41.91 16.82 39.11 C 19.61 36.32 19.61 31.80 16.82 29.01 C 14.03 26.22 9.50 26.22 6.71 29.01 C 3.92 31.80 3.92 36.32 6.71 39.11 "></path>
+<path style="fill:var(--logo-peach,transparent)" d="M 14.29 22.92 C 14.29 18.97 11.09 15.77 7.15 15.77 C 3.20 15.77 0.00 18.97 0.00 22.92 C 0.00 26.86 3.20 30.06 7.15 30.06 C 11.09 30.06 14.29 26.86 14.29 22.92 "></path>
+<path style="fill:var(--logo-peach,transparent)" d="M 45.83 22.92 C 45.83 18.97 42.63 15.77 38.68 15.77 C 34.74 15.77 31.54 18.97 31.54 22.92 C 31.54 26.86 34.74 30.06 38.68 30.06 C 42.63 30.06 45.83 26.86 45.83 22.92 "></path></g><path d="M59.1,17.51h5.55v1.13h-1.86c-.47.85-.98,1.57-1.54,2.13.91.35,1.83.72,2.74,1.11l-.74,1.2c-1.03-.49-2.07-.95-3.12-1.38-.08.04-.15.08-.23.14-1.27.72-2.95,1.13-5.06,1.22l-.34-1.32c1.67.01,3.04-.2,4.11-.64-.89-.34-1.78-.65-2.68-.93.41-.49.78-1,1.12-1.53h-2.43v-1.13h3.1c.21-.39.41-.79.59-1.2h-3.19v-3.49h3.78v-.97h-3.44v-2.25h-.91v-1.05h.91v-2.35h3.44v-1.05h1.33v1.05h3.44v2.35h1.2v1.05h-1.2v2.25h-3.44v.97h3.8v3.49h-4.26c-.21.43-.44.83-.67,1.2ZM58.89,13.86h-2.49v1.4h2.49v-1.4ZM56.72,8.54h2.17v-1.3h-2.17v1.3ZM58.89,9.59h-2.17v1.2h2.17v-1.2ZM61.4,18.63h-3c-.23.32-.46.63-.68.93.73.23,1.48.48,2.22.74.53-.44,1.02-1,1.46-1.67ZM60.22,8.54h2.17v-1.3h-2.17v1.3ZM62.39,9.59h-2.17v1.2h2.17v-1.2ZM62.73,13.86h-2.51v1.4h2.51v-1.4ZM64.12,12.91c1.37-1.8,2.31-4.42,2.83-7.86l1.39.1c-.19,1.05-.41,2.03-.65,2.93h4.54v1.42h-1.12v1.59c0,2.81-.61,5.32-1.84,7.53.75,1.14,1.76,2.26,3.02,3.38l-1.03,1.09c-1.12-1.07-2.04-2.14-2.78-3.2-.81,1.16-1.81,2.24-3,3.22l-.95-1.18c1.29-1,2.35-2.11,3.16-3.36-.2-.38-.38-.75-.53-1.13-.52-1.25-.91-2.88-1.16-4.89-.29.56-.61,1.07-.95,1.53l-.93-1.16ZM68.47,17.2c.9-1.81,1.35-3.85,1.35-6.11v-1.59h-2.57c-.1.31-.2.61-.3.89.27,2.86.74,5.04,1.41,6.56.04.09.08.17.11.25Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"></path><path d="M80.03,7.13h9.2v-1.98h1.37v1.98h3.95v1.26h-3.95c.03,2.39.12,4.44.29,6.13,1.17-1.22,2.03-2.63,2.59-4.23l1.18.52c-.7,2.1-1.88,3.91-3.54,5.45.09.57.18,1.08.29,1.53.53,2.28,1.03,3.41,1.5,3.41.37,0,.72-1,1.06-3.01l1.05,1.01c-.51,2.48-1.21,3.73-2.11,3.73-1.08,0-1.97-1.43-2.66-4.29-.11-.44-.22-.91-.3-1.4-.38.28-.79.56-1.22.83l-.91-1.14c.67-.4,1.29-.83,1.86-1.3-.28-2.08-.43-4.5-.44-7.26h-9.2v2.87c0,2.3-.58,4.44-1.73,6.4l-1.16-.83c1.01-1.71,1.52-3.56,1.52-5.57v-4.13h1.37ZM78,22.2c.48-1.24.83-2.52,1.05-3.84l1.24.19c-.19,1.36-.52,2.66-.99,3.92l-1.29-.27ZM81.08,9.77h6.98v1.2h-6.98v-1.2ZM81.08,21.08v-2.99h1.37v2.89c0,.34.17.5.51.5h2.28c.42,0,.63-.21.63-.62v-1.4l1.25.35v1.26c0,1.15-.52,1.73-1.56,1.73h-2.93c-1.04,0-1.56-.58-1.56-1.73ZM82.69,12.23h4.89v4.15h-6.14v-4.15h1.25ZM86.32,13.4h-3.63v1.82h3.63v-1.82ZM82.94,17.45l1.03-.66c.65.67,1.2,1.35,1.67,2.04l-1.1.66c-.41-.66-.94-1.34-1.6-2.04ZM87.41,18.44l1.2-.27c.56,1.27,1,2.49,1.31,3.67l-1.29.25c-.24-1.14-.65-2.35-1.22-3.65ZM91.48,5.65l.95-.58c.53.48.98.94,1.35,1.4l-1.03.64c-.28-.41-.7-.9-1.27-1.45Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"></path><path d="M100.01,23.08l-.4-1.22c2.33-.14,4.58-.45,6.73-.91l.57,1.07c-2.21.53-4.51.89-6.9,1.07ZM114.08,13.3h-11.31v-2h-3.06v-1.07h3.06v-1.92h11.31v1.92h3.08v1.07h-3.08v2ZM115.26,7.42h-13.69v1.88h-1.39v-3.01h7.49c-.06-.41-.17-.85-.3-1.32l1.39-.1c.14.49.24.96.3,1.42h7.59v3.07h-1.39v-1.94ZM103.28,14.09h11.71v6.65h-13.1v-6.65h1.39ZM103.28,16.03h10.33v-.97h-10.33v.97ZM103.28,17.91h10.33v-.97h-10.33v.97ZM113.61,18.83h-10.33v.95h10.33v-.95ZM107.83,10.23v-.95h-3.69v.95h3.69ZM107.83,12.33v-1.03h-3.69v1.03h3.69ZM109.14,9.28v.95h3.57v-.95h-3.57ZM109.14,11.3v1.03h3.57v-1.03h-3.57ZM110.05,22.03l.61-.95c2,.15,4.24.46,6.71.91l-.61,1.2c-2.29-.52-4.53-.91-6.71-1.16Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"></path><path d="M123.25,17.33c-.11,1.77-.27,3.53-.46,5.26l-.82-.08c.21-2.07.39-3.81.51-5.22l.76.04ZM122.7,14.75V5.83h6.39v1.18h-2.21v1.84h1.92v1.14h-1.92v1.77h1.92v1.14h-1.92v1.84h2.24v3.41c0,1.45-.04,2.45-.11,3.01-.06.62-.28,1.07-.65,1.36-.34.28-.94.43-1.79.43h-1.1l-.34-1.36h1.33c.48,0,.82-.09,1.03-.27.19-.15.31-.45.36-.87.05-.45.08-1.29.08-2.5v-2.02h-5.23v-1.18ZM124.43,17.22c.1,1.59.18,3.18.23,4.75l-.74.04c-.05-1.87-.11-3.45-.17-4.73l.69-.06ZM125.7,8.85v-1.84h-1.77v1.84h1.77ZM125.7,10h-1.77v1.77h1.77v-1.77ZM123.93,12.91v1.84h1.77v-1.84h-1.77ZM125.74,17.02c.16,1.22.32,2.42.46,3.63l-.74.08c-.14-1.42-.27-2.62-.38-3.59l.67-.12ZM127.03,16.87c.22.98.41,1.97.59,2.95l-.67.12c-.18-1.15-.34-2.12-.49-2.91l.57-.16ZM132.39,19.12c.63.5,1.21,1.05,1.73,1.65l-.87,1.01c-.39-.54-.82-1.05-1.27-1.53-.47,1.02-1.16,1.97-2.07,2.85l-1.03-.87c1.51-1.33,2.4-2.9,2.68-4.71l1.12.27c-.05.47-.15.91-.29,1.34ZM137.49,10.66h-5.95v-1.03c-.52.4-1.06.77-1.63,1.11l-.91-1.11c2.23-1.2,4.01-2.79,5.34-4.77l1.31.41c-.14.21-.29.41-.44.62,1.47,1.44,3.08,2.6,4.83,3.49l-.82,1.2c-.6-.34-1.17-.7-1.73-1.11v1.18ZM133.91,12.19v5.12h-3.9v-5.12h3.9ZM131.12,13.45v2.6h1.69v-2.6h-1.69ZM131.82,9.42h5.59c-1.07-.75-2.05-1.6-2.95-2.56-.8.94-1.68,1.8-2.64,2.56ZM137.22,19.39c1,.75,1.92,1.6,2.76,2.54l-.89,1.05c-.7-.91-1.47-1.74-2.32-2.5-.48.96-1.16,1.85-2.03,2.68l-1.01-.87c1.53-1.35,2.45-2.94,2.76-4.77l1.1.29c-.08.54-.2,1.07-.36,1.59ZM138.99,12.19v5.12h-3.86v-5.12h3.86ZM136.23,13.45v2.6h1.65v-2.6h-1.65Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"></path><path d="M147.6,10.04h11.9v1.34h-6.96c-1.2,1.07-2.3,1.95-3.29,2.62,2.52-.1,5.31-.19,8.37-.27-.47-.44-.99-.89-1.56-1.36l1.03-.74c1.61,1.28,2.98,2.54,4.11,3.76l-1.16.83c-.33-.41-.72-.85-1.16-1.3-1.62.03-3.19.06-4.7.1v2.35h6.96v1.3h-6.96v2.23h7.95v1.4h-17.21v-1.4h7.83v-2.23h-6.81v-1.3h6.81v-2.29c-2.02.08-3.93.18-5.74.31l-.27-1.3c.68-.25,1.48-.73,2.4-1.45.52-.41,1.02-.83,1.5-1.26h-3.04v-1.34ZM160.21,8.41h-13.44v2.68h-1.41v-4.05h7.49c-.1-.56-.24-1.14-.42-1.77l1.41-.12c.15.65.28,1.27.38,1.88h7.4v4.05h-1.41v-2.68Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"></path><path d="M56.02,32.13h1.88l3.7,5.97h.02v-5.97h1.42v7.97h-1.8l-3.78-6.16h-.02v6.16h-1.42v-7.97Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"></path><path d="M73.01,37.17c0,.48-.08.91-.25,1.3-.17.39-.39.71-.68.99-.29.27-.62.48-1.01.62s-.81.22-1.27.22-.88-.07-1.27-.22c-.39-.15-.73-.35-1.02-.62-.29-.27-.51-.6-.68-.99-.16-.39-.24-.82-.24-1.3v-5.04h1.42v4.99c0,.23.03.46.09.69.06.23.16.43.3.61.14.18.32.33.55.44.23.11.51.17.85.17s.62-.06.85-.17c.23-.11.41-.26.55-.44.14-.18.24-.38.3-.61.06-.23.09-.46.09-.69v-4.99h1.42v5.04Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"></path><path d="M76.56,32.13h2.22l2.07,5.66h.03l2.05-5.66h2.23v7.97h-1.41v-6.41h-.02l-2.42,6.41h-.99l-2.39-6.41h-.02v6.41h-1.35v-7.97Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"></path><path d="M88.77,32.13h5.28v1.24h-3.86v2.03h3.66v1.19h-3.66v2.25h4.06v1.26h-5.48v-7.97Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"></path><path d="M97.5,32.13h2.77c.38,0,.74.04,1.09.12.35.08.67.21.94.39.27.18.49.42.66.71.16.29.25.65.25,1.07,0,.58-.16,1.05-.49,1.41-.33.36-.77.61-1.33.74l2.13,3.54h-1.71l-1.85-3.38h-1.04v3.38h-1.42v-7.97ZM100.08,35.56c.2,0,.41-.01.61-.04.2-.03.38-.09.55-.17.16-.08.29-.2.4-.35.11-.15.16-.35.16-.59,0-.22-.05-.4-.15-.53s-.22-.25-.37-.33c-.15-.08-.32-.14-.51-.17-.19-.03-.38-.04-.56-.04h-1.28v2.24h1.16Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"></path><path d="M108.94,32.13h1.23l3.43,7.97h-1.62l-.74-1.82h-3.46l-.72,1.82h-1.59l3.47-7.97ZM110.74,37.06l-1.23-3.24-1.25,3.24h2.48Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"></path><path d="M121.79,33.99c-.21-.29-.48-.49-.82-.62-.34-.13-.67-.2-.99-.2-.41,0-.79.07-1.13.22-.34.15-.63.36-.87.62-.24.26-.43.57-.56.92-.13.35-.2.74-.2,1.15,0,.44.06.83.19,1.19.13.36.31.67.55.93.24.26.52.46.85.6.33.14.7.21,1.11.21s.81-.08,1.14-.25c.33-.17.6-.39.8-.67l1.14.8c-.35.44-.78.79-1.29,1.03-.51.24-1.11.37-1.79.37-.62,0-1.19-.1-1.72-.31-.52-.21-.97-.5-1.35-.87-.37-.37-.67-.81-.88-1.33-.21-.51-.31-1.08-.31-1.71s.11-1.21.33-1.73c.22-.51.53-.95.91-1.31.39-.36.84-.64,1.37-.83.53-.19,1.1-.29,1.71-.29.25,0,.52.02.8.07.28.05.54.12.8.23.26.1.5.23.72.38s.42.33.57.54l-1.08.86Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"></path><path d="M127.52,36.64l-2.99-4.51h1.73l2,3.36,2.03-3.36h1.64l-2.99,4.51v3.46h-1.42v-3.46Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"></path><path d="M138.86,32.13h1.42v6.71h3.39v1.26h-4.81v-7.97Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"></path><path d="M148.97,32.13h1.23l3.43,7.97h-1.62l-.74-1.82h-3.46l-.72,1.82h-1.59l3.47-7.97ZM150.77,37.06l-1.23-3.24-1.25,3.24h2.48Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"></path><path d="M156.28,32.13h3.11c.3,0,.6.04.89.11.29.07.55.19.78.35.23.16.41.37.56.62.14.26.21.56.21.92,0,.45-.13.82-.38,1.11-.25.29-.59.5-1,.63v.02c.5.07.91.26,1.24.59s.48.75.48,1.29c0,.44-.09.8-.26,1.1-.17.3-.4.53-.68.71-.28.18-.6.31-.97.39-.36.08-.73.12-1.11.12h-2.87v-7.97ZM157.7,35.37h1.26c.47,0,.83-.09,1.08-.28.25-.19.37-.45.37-.8s-.13-.62-.38-.77c-.26-.15-.65-.23-1.19-.23h-1.14v2.07ZM157.7,38.9h1.27c.18,0,.38-.01.59-.04.21-.03.4-.08.58-.16.18-.08.32-.2.44-.36.12-.16.17-.37.17-.63,0-.42-.14-.71-.43-.88-.29-.17-.72-.25-1.29-.25h-1.33v2.32Z" style="fill:var(--logo-ink,currentColor)" stroke-width="0"></path></g></symbol></svg>
 <div class="deck">
 
 <!-- 001_cover.html -->
@@ -1466,7 +1547,7 @@
 <section class="slide probe-photo pm-fb" style="background:#215A39;" data-frag="001_cover">
   <img class="pm-fb__img" data-bleed="50 50" src="assets/f-cover.jpg" alt="傍晚窗邊的書桌：孩子從攤開的筆記本抬起頭望向窗外，桌上是發亮的筆電">
   <div class="pm-fb__scrim"></div>
-  <svg class="pm-fb__logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg>
+  <svg class="pm-fb__logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg>
   <div class="pm-fb__inner">
     <div class="pm-fb__title pm-fb__title--xl">AI 時代，<br>孩子要學什麼？</div>
     <div class="pm-fb__sub">賴以威</div>
@@ -1476,8 +1557,8 @@
 <!-- 002_speaker.html -->
 <!-- old:2 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="002_speaker">
-  <div class="page-label"><span class="page-label__num">02</span><span class="page-label__bar"></span><span>講者</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">02</span><span class="page-label__bar"></span><span class="">講者</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-me">
       <div class="pm-col">
@@ -1486,10 +1567,10 @@
           <div class="pm-me__now">臺師大電機系暨<br>整合教育國際博士學位學程副教授</div>
         </div>
         <ul class="pm-list">
-          <li>國教署中央輔導團數學領域召集人</li>
-          <li>二十餘本科普書著作</li>
-          <li>HBO 影集《戒指流浪記》原著作者</li>
-          <li>數學教育動畫「閻小妹大戰數學魔」編劇</li>
+          <li class="">國教署中央輔導團數學領域召集人</li>
+          <li class="">二十餘本科普書著作</li>
+          <li class="">HBO 影集《戒指流浪記》原著作者</li>
+          <li class="">數學教育動畫「閻小妹大戰數學魔」編劇</li>
         </ul>
       </div>
       <div class="pm-me__photo"><img src="assets/s02_64580c89.jpg" alt="賴以威形象照"></div>
@@ -1501,7 +1582,7 @@
 <section class="slide probe-chapter" style="background:#FEF4E7;" data-frag="100_ch1">
   <div class="probe-chapter__left"><img class="pm-chap__img" src="assets/f-ch1.jpg" alt="晨光書房：孩子坐在木書桌前托著下巴思考，桌上有發亮的筆電與攤開的數學筆記本"><div class="probe-chapter__num">01</div></div>
   <div class="probe-chapter__right">
-    <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+    <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
     <div class="probe-chapter__label">CHAPTER 01</div>
     <div class="probe-chapter__title">AI 與學習</div>
   </div>
@@ -1510,8 +1591,8 @@
 <!-- 104_ask.html -->
 <!-- src:base 03 -->
 <section class="slide probe-breather d4a-big" style="background:#215A39;" data-frag="104_ask">
-  <div class="page-label"><span class="page-label__num">04</span><span class="page-label__bar"></span><span>提問</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">04</span><span class="page-label__bar"></span><span class="">提問</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame" style="justify-content:center;align-items:center;">
     <div class="probe-breather__quote">你覺得孩子用 AI<br>會不會<b>學得更好</b>？</div>
   </div>
@@ -1519,26 +1600,26 @@
 <!-- 108_bastani.html -->
 <!-- src:base 04 -->
 <section class="slide d4a-bas" style="background:#FEF4E7;" data-frag="108_bastani">
-  <div class="page-label"><span class="page-label__num">05</span><span class="page-label__bar"></span><span>成績研究</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">05</span><span class="page-label__bar"></span><span class="">成績研究</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
-    <div class="pm-hero hero">AI 輔助下，平日成績提升<span class="r1-but" data-reveal>　但考試反而出問題</span></div>
+    <div class="pm-hero hero">AI 輔助下，平日成績提升<span class="r1-but" data-reveal="">　但考試反而出問題</span></div>
     <div class="pm-main">
       <div class="r1-chart">
         <div class="r1-grp">
           <div class="r1-plot">
             <div class="r1-col"><div class="r1-up"><div class="r1-v">48%</div><div class="r1-bar" style="height:calc(48*0.125*var(--u));"></div></div><div class="r1-dn"></div></div>
-            <div class="r1-col" data-reveal><div class="r1-up"></div><div class="r1-dn"><div class="r1-bar r1-bar--red" style="height:calc(17*0.125*var(--u));"></div><div class="r1-v r1-v--red">-17%</div></div></div>
+            <div class="r1-col" data-reveal=""><div class="r1-up"></div><div class="r1-dn"><div class="r1-bar r1-bar--red" style="height:calc(17*0.125*var(--u));"></div><div class="r1-v r1-v--red">-17%</div></div></div>
           </div>
-          <div class="r1-keys"><span>平日成績</span><span>考試</span></div>
+          <div class="r1-keys"><span class="">平日成績</span><span class="">考試</span></div>
           <div class="r1-name">GPT Base<small>無護欄</small></div>
         </div>
         <div class="r1-grp">
           <div class="r1-plot">
             <div class="r1-col"><div class="r1-up"><div class="r1-v">127%</div><div class="r1-bar" style="height:calc(127*0.125*var(--u));"></div></div><div class="r1-dn"></div></div>
-            <div class="r1-col" data-reveal><div class="r1-up"></div><div class="r1-dn"><div class="r1-bar r1-bar--flat"></div><div class="r1-v r1-v--dark">≈ 0%　持平</div></div></div>
+            <div class="r1-col" data-reveal=""><div class="r1-up"></div><div class="r1-dn"><div class="r1-bar r1-bar--flat"></div><div class="r1-v r1-v--dark">≈ 0%　持平</div></div></div>
           </div>
-          <div class="r1-keys"><span>平日成績</span><span>考試</span></div>
+          <div class="r1-keys"><span class="">平日成績</span><span class="">考試</span></div>
           <div class="r1-name">GPT Tutor<small>有護欄</small></div>
         </div>
       </div>
@@ -1549,8 +1630,8 @@
 <!-- 112_bat-ball.html -->
 <!-- src:base 05 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="112_bat-ball">
-  <div class="page-label"><span class="page-label__num">06</span><span class="page-label__bar"></span><span>球棒與球</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">06</span><span class="page-label__bar"></span><span class="">球棒與球</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero">算一道數學題吧！</div>
     <div class="pm-split">
@@ -1566,8 +1647,8 @@
 <!-- 116_crt.html -->
 <!-- src:base 06 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="116_crt">
-  <div class="page-label"><span class="page-label__num">07</span><span class="page-label__bar"></span><span>CRT</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">07</span><span class="page-label__bar"></span><span class="">CRT</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero">認知反思測驗（Cognitive reflection test：CRT）</div>
     <div class="pm-main">
@@ -1575,13 +1656,13 @@
         <div class="r1-sys__col r1-sys__col--bad">
           <div class="r1-sys__head">System 1<small>直覺反應</small></div>
           <div class="pm-text">又快又省力，容易出錯</div>
-          <div class="r1-sys__card"><span>球棒比球貴 1000 元</span><b>球 = 100 元？<svg class="r1-ic" viewBox="0 0 24 24" role="img" aria-label="錯"><path d="M6 6 L18 18 M18 6 L6 18" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg>錯</b></div>
+          <div class="r1-sys__card"><span class="">球棒比球貴 1000 元</span><b class="">球 = 100 元？<svg class="r1-ic" viewBox="0 0 24 24" role="img" aria-label="錯"><path d="M6 6 L18 18 M18 6 L6 18" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"></path></svg>錯</b></div>
         </div>
         <div class="r1-sys__arrow" data-anim="none">→</div>
-        <div class="r1-sys__col" data-reveal>
+        <div class="r1-sys__col" data-reveal="">
           <div class="r1-sys__head">System 2<small>深度思考</small></div>
           <div class="pm-text">慢但可靠，更準確</div>
-          <div class="r1-sys__card"><span>等等，讓我算一下...</span><b>球 = 50 元<svg class="r1-ic" viewBox="0 0 24 24" role="img" aria-label="對"><path d="M4 13 L9.5 18.5 L20 6" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>對</b></div>
+          <div class="r1-sys__card"><span class="">等等，讓我算一下...</span><b class="">球 = 50 元<svg class="r1-ic" viewBox="0 0 24 24" role="img" aria-label="對"><path d="M4 13 L9.5 18.5 L20 6" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>對</b></div>
         </div>
       </div>
     </div>
@@ -1591,8 +1672,8 @@
 <!-- 120_ai-experiment.html -->
 <!-- src:base 07 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="120_ai-experiment">
-  <div class="page-label"><span class="page-label__num">08</span><span class="page-label__bar"></span><span>AI 實驗</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">08</span><span class="page-label__bar"></span><span class="">AI 實驗</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero">有 AI 幫忙，成績反而更差？</div>
     <div class="pm-main">
@@ -1601,7 +1682,7 @@
         <div class="r1-duel__arrow" data-anim="none">→</div>
         <div class="r1-duel__side"><div class="pm-label pm-red">有 AI</div><div class="r1-duel__num">31.5%</div><div class="pm-text pm-dim">AI 給錯答案時的答對率</div></div>
       </div>
-      <div class="r1-facts" data-reveal>
+      <div class="r1-facts" data-reveal="">
         <div class="pm-text">AI 答對 → <b>93%</b> 照做<br>AI 答錯 → <b class="pm-red">80%</b> 也照做</div>
         <div class="pm-band">不管對錯<b>都信</b></div>
       </div>
@@ -1612,8 +1693,8 @@
 <!-- 124_surrender-offload.html -->
 <!-- src:base 08 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="124_surrender-offload">
-  <div class="page-label"><span class="page-label__num">09</span><span class="page-label__bar"></span><span>投降 vs 卸載</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">09</span><span class="page-label__bar"></span><span class="">投降 vs 卸載</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero">認知投降 vs. 認知卸載</div>
     <div class="pm-text r1-svo__pre">問題 <span data-anim="none">→</span> System 1（直覺想一下）<span data-anim="none">→</span> 問 AI <span data-anim="none">→</span></div>
@@ -1621,15 +1702,15 @@
       <div class="r1-svo__card r1-svo__card--bad">
         <div class="r1-svo__fig"><img src="assets/f-surrender.jpg" style="object-position:center 20%;" alt="插畫：一個人在書本前攤手，把問題交出去"></div>
         <div class="r1-svo__body">
-          <div class="r1-svo__head"><svg class="r1-ic" viewBox="0 0 24 24" role="img" aria-label="錯"><path d="M6 6 L18 18 M18 6 L6 18" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg>認知投降</div>
+          <div class="r1-svo__head"><svg class="r1-ic" viewBox="0 0 24 24" role="img" aria-label="錯"><path d="M6 6 L18 18 M18 6 L6 18" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"></path></svg>認知投降</div>
           <div class="pm-text">直接採用</div>
           <div class="r1-svo__warn">System 2 從未啟動</div>
         </div>
       </div>
-      <div class="r1-svo__card" data-reveal>
+      <div class="r1-svo__card" data-reveal="">
         <div class="r1-svo__fig"><img src="assets/f-offload.jpg" style="object-position:center 9%;" alt="插畫：一個人把大腦交給機器手臂"></div>
         <div class="r1-svo__body">
-          <div class="r1-svo__head"><svg class="r1-ic" viewBox="0 0 24 24" role="img" aria-label="對"><path d="M4 13 L9.5 18.5 L20 6" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>認知卸載</div>
+          <div class="r1-svo__head"><svg class="r1-ic" viewBox="0 0 24 24" role="img" aria-label="對"><path d="M4 13 L9.5 18.5 L20 6" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>認知卸載</div>
           <div class="pm-text">System 2 判斷合理性</div>
           <div class="pm-text"><span data-anim="none">↓</span> 決定採納或修改</div>
         </div>
@@ -1641,8 +1722,8 @@
 <!-- 128_who-offloads.html -->
 <!-- src:base 09 -->
 <section class="slide d4a-who" style="background:#FEF4E7;" data-frag="128_who-offloads">
-  <div class="page-label"><span class="page-label__num">10</span><span class="page-label__bar"></span><span>誰能卸載</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">10</span><span class="page-label__bar"></span><span class="">誰能卸載</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero">什麼人可以做到卸載？</div>
     <div class="pm-main">
@@ -1652,7 +1733,7 @@
           <div class="r1-who__t">反思傾向</div>
           <div class="pm-text">願意「停下來重新想」</div>
         </div>
-        <div class="pm-card pm-card--line" data-reveal>
+        <div class="pm-card pm-card--line" data-reveal="">
           <div class="pm-label r1-who__src">Nave (2026)</div>
           <div class="r1-who__t">高認知需求、<br>高流體智力</div>
           <div class="pm-text">喜歡動腦筋、靈活思考</div>
@@ -1665,35 +1746,35 @@
 <!-- 132_affect.html -->
 <!-- src:base 10 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="132_affect">
-  <div class="page-label"><span class="page-label__num">11</span><span class="page-label__bar"></span><span>情意面</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">11</span><span class="page-label__bar"></span><span class="">情意面</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="r1-mast">
       <div class="r1-mast__fig">
 <svg viewBox="150 30 700 670" preserveAspectRatio="xMidYMid meet" role="img" aria-label="精熟數學指向好用、好學、好玩三個圓的概念圖">
-<circle cx="500" cy="425" r="272" fill="#FCE8CF"/>
-<g transform="translate(500,425) rotate(0)"><polygon points="-24,-95 24,-95 24,-166 50,-166 0,-206 -50,-166 -24,-166" fill="#215A39"/></g>
-<g transform="translate(500,425) rotate(-120)"><polygon points="-24,-95 24,-95 24,-166 50,-166 0,-206 -50,-166 -24,-166" fill="#215A39"/></g>
-<g transform="translate(500,425) rotate(120)"><polygon points="-24,-95 24,-95 24,-166 50,-166 0,-206 -50,-166 -24,-166" fill="#215A39"/></g>
-<circle cx="500" cy="425" r="112" fill="#379C39"/>
-<text x="500" y="425" text-anchor="middle" dominant-baseline="central" font-size="40" font-weight="700" letter-spacing="6" fill="#FFFFFF">精熟數學</text>
-<circle cx="500" cy="125" r="84" fill="#FFFFFF" stroke="#379C39" stroke-width="7"/>
-<text x="500" y="125" text-anchor="middle" dominant-baseline="central" font-size="50" font-weight="700" letter-spacing="3" fill="#3C3C3C">好用</text>
-<circle cx="240" cy="575" r="84" fill="#FFFFFF" stroke="#379C39" stroke-width="7"/>
-<text x="240" y="575" text-anchor="middle" dominant-baseline="central" font-size="50" font-weight="700" letter-spacing="3" fill="#3C3C3C">好學</text>
-<circle cx="760" cy="575" r="84" fill="#FFFFFF" stroke="#379C39" stroke-width="7"/>
-<text x="760" y="575" text-anchor="middle" dominant-baseline="central" font-size="50" font-weight="700" letter-spacing="3" fill="#3C3C3C">好玩</text>
+<circle cx="500" cy="425" r="272" fill="#FCE8CF"></circle>
+<g transform="translate(500,425) rotate(0)"><polygon points="-24,-95 24,-95 24,-166 50,-166 0,-206 -50,-166 -24,-166" fill="#215A39"></polygon></g>
+<g transform="translate(500,425) rotate(-120)"><polygon points="-24,-95 24,-95 24,-166 50,-166 0,-206 -50,-166 -24,-166" fill="#215A39"></polygon></g>
+<g transform="translate(500,425) rotate(120)"><polygon points="-24,-95 24,-95 24,-166 50,-166 0,-206 -50,-166 -24,-166" fill="#215A39"></polygon></g>
+<circle cx="500" cy="425" r="112" fill="#379C39"></circle>
+<text x="500" y="425" text-anchor="middle" dominant-baseline="central" font-size="40" font-weight="700" letter-spacing="6" fill="#FFFFFF" class="">精熟數學</text>
+<circle cx="500" cy="125" r="84" fill="#FFFFFF" stroke="#379C39" stroke-width="7"></circle>
+<text x="500" y="125" text-anchor="middle" dominant-baseline="central" font-size="50" font-weight="700" letter-spacing="3" fill="#3C3C3C" class="">好用</text>
+<circle cx="240" cy="575" r="84" fill="#FFFFFF" stroke="#379C39" stroke-width="7"></circle>
+<text x="240" y="575" text-anchor="middle" dominant-baseline="central" font-size="50" font-weight="700" letter-spacing="3" fill="#3C3C3C" class="">好學</text>
+<circle cx="760" cy="575" r="84" fill="#FFFFFF" stroke="#379C39" stroke-width="7"></circle>
+<text x="760" y="575" text-anchor="middle" dominant-baseline="central" font-size="50" font-weight="700" letter-spacing="3" fill="#3C3C3C" class="">好玩</text>
 </svg>
       </div>
-      <div class="r1-mast__say" data-reveal>所以我們特別強調<br><b>情意面</b>的重要。</div>
+      <div class="r1-mast__say" data-reveal="">所以我們特別強調<br><b>情意面</b>的重要。</div>
     </div>
   </div>
 </section>
 <!-- 136_active-teaching.html -->
 <!-- src:base 11 -->
 <section class="slide probe-breather d4a-big" style="background:#215A39;" data-frag="136_active-teaching">
-  <div class="page-label"><span class="page-label__num">12</span><span class="page-label__bar"></span><span>主動教學</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">12</span><span class="page-label__bar"></span><span class="">主動教學</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame" style="justify-content:center;align-items:center;">
     <div class="probe-breather__quote">另一個避免認知投降的方法：<br>讓 AI 更主動「<b>教學</b>」</div>
   </div>
@@ -1701,8 +1782,8 @@
 <!-- 140_why.html -->
 <!-- src:base 22 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="140_why">
-  <div class="page-label"><span class="page-label__num">13</span><span class="page-label__bar"></span><span>兩種自動化</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">13</span><span class="page-label__bar"></span><span class="">兩種自動化</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero">為什麼會這樣？</div>
     <div class="pm-main">
@@ -1723,15 +1804,15 @@
         </div>
       </div>
     </div>
-    <div class="pm-foot foot" data-reveal>好老師會<b>主動提問</b>，不會放過任何一個讓學生可以思考的機會</div>
+    <div class="pm-foot foot" data-reveal="">好老師會<b>主動提問</b>，不會放過任何一個讓學生可以思考的機會</div>
     <div class="pm-cite cite">Bastani et al. (2025), <i>PNAS</i>　N≈1,000　｜　示意圖為 AI 生成</div>
   </div>
 </section>
 <!-- 144_adaptive.html -->
 <!-- src:base 23 -->
 <section class="slide d4a-ad" style="background:#FEF4E7;" data-frag="144_adaptive">
-  <div class="page-label"><span class="page-label__num">14</span><span class="page-label__bar"></span><span>出題順序</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">14</span><span class="page-label__bar"></span><span class="">出題順序</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero"><small>台北 10 所高中 · n = 770</small>比前兩種好的 AI：提供最適合的題目</div>
     <div class="r2-ad">
@@ -1743,7 +1824,7 @@
         </div>
       </div>
       <div class="r2-arrow" data-anim="none">→</div>
-      <div class="r2-res" data-reveal>
+      <div class="r2-res" data-reveal="">
         <div class="r2-res__l">期末紙筆考成績</div>
         <div class="r2-res__n" data-anim="none">＋0.15</div>
         <div class="r2-res__u">個標準差</div>
@@ -1755,8 +1836,8 @@
 <!-- 148_harvard.html -->
 <!-- src:base 24 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="148_harvard">
-  <div class="page-label"><span class="page-label__num">15</span><span class="page-label__bar"></span><span>哈佛實驗</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">15</span><span class="page-label__bar"></span><span class="">哈佛實驗</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero"><small>哈佛物理課：一週在教室上課，一週回宿舍用 AI 自學</small>進步 2.3 倍、少花 11 分鐘</div>
     <div class="pm-main">
@@ -1765,16 +1846,16 @@
         <div class="r2-hv__t">成績<span>滿分是 6 分</span></div>
         <div class="r2-hv__l">宿舍組</div>
         <div class="r2-hv__bar"><div class="r2-hv__base"></div><div class="r2-hv__inc" style="width:21.6%"></div><div class="r2-hv__v" data-anim="none">4.5<small>進步 1.75 分</small></div></div>
-        <div class="r2-hv__big"><b data-anim="none">2.3<small> 倍</small></b></div>
+        <div class="r2-hv__big"><b data-anim="none" class="">2.3<small> 倍</small></b></div>
         <div class="r2-hv__l r2-hv__l--gray">教室組</div>
         <div class="r2-hv__bar"><div class="r2-hv__base"></div><div class="r2-hv__inc r2-hv__inc--gray" style="width:9.3%"></div><div class="r2-hv__v r2-hv__v--gray" data-anim="none">3.5<small>進步 0.75 分</small></div></div>
         <div class="r2-hv__start">兩組起點相同　2.75 分</div>
       </div>
-      <div class="r2-hv" data-reveal>
+      <div class="r2-hv" data-reveal="">
           <div class="r2-hv__t">學習時間<span>中位數</span></div>
           <div class="r2-hv__l">宿舍組</div>
           <div class="r2-hv__bar"><div class="r2-hv__full" style="width:49%"></div><div class="r2-hv__v" data-anim="none">49<small>分鐘</small></div></div>
-          <div class="r2-hv__big"><b data-anim="none">少了 11<small> 分鐘</small></b></div>
+          <div class="r2-hv__big"><b data-anim="none" class="">少了 11<small> 分鐘</small></b></div>
           <div class="r2-hv__l r2-hv__l--gray">教室組</div>
           <div class="r2-hv__bar"><div class="r2-hv__full r2-hv__full--gray" style="width:60%"></div><div class="r2-hv__v r2-hv__v--gray" data-anim="none">60<small>分鐘</small></div></div>
       </div>
@@ -1786,8 +1867,8 @@
 <!-- 152_seven.html -->
 <!-- src:base 25 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="152_seven">
-  <div class="page-label"><span class="page-label__num">16</span><span class="page-label__bar"></span><span>七個條件</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">16</span><span class="page-label__bar"></span><span class="">七個條件</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero">要同時做到「快」跟「好」，需要七個條件</div>
     <div class="pm-main">
@@ -1800,7 +1881,7 @@
           <div class="r2-sev__items"><span class="r2-sev__it"><span class="r2-n" data-anim="none">3</span>讓學生主動參與</span><span class="r2-sev__it"><span class="r2-n" data-anim="none">4</span>控制認知負荷</span><span class="r2-sev__it"><span class="r2-n" data-anim="none">5</span>鼓勵成長心態</span></div>
           <div class="r2-sev__v">system prompt 與「教學知識庫」</div>
         </div>
-        <div class="r2-sev__row r2-sev__row--key" data-reveal>
+        <div class="r2-sev__row r2-sev__row--key" data-reveal="">
           <div class="r2-sev__items"><span class="r2-sev__it"><span class="r2-n" data-anim="none">6</span>內容鷹架</span><span class="r2-sev__it"><span class="r2-n" data-anim="none">7</span>正確性</span></div>
           <div class="r2-sev__v">必須要有完整的內容</div>
         </div>
@@ -1812,14 +1893,14 @@
 <!-- 156_content.html -->
 <!-- src:base 25 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="156_content">
-  <div class="page-label"><span class="page-label__num">17</span><span class="page-label__bar"></span><span>完整的內容</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">17</span><span class="page-label__bar"></span><span class="">完整的內容</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero">第 6、7 點，必須要有完整的內容</div>
     <div class="pm-split r2-key">
-      <div class="pm-col" style="gap:calc(2.4*var(--u));">
+      <div class="pm-col" style="gap: calc(2.4*var(--u));">
         <div class="r2-key__its"><span class="r2-sev__it"><span class="r2-n" data-anim="none">6</span>內容鷹架</span><span class="r2-sev__it"><span class="r2-n" data-anim="none">7</span>正確性</span></div>
-        <ul class="pm-list"><li>題庫</li><li>詳解</li><li>教學指引</li></ul>
+        <ul class="pm-list"><li class="">題庫</li><li class="">詳解</li><li class="">教學指引</li></ul>
       </div>
       <div class="pm-fig"><img src="assets/f-solutions.jpg" alt="一疊手寫逐步詳解的稿紙，上面擱著一枝鋼筆，一條細線從稿紙牽到旁邊的小螢幕"></div>
     </div>
@@ -1831,7 +1912,7 @@
 <section class="slide probe-photo pm-fb" style="background:#215A39;" data-frag="168_transport">
   <img class="pm-fb__img" data-bleed="50 50" src="assets/f-transport.jpg" alt="傍晚的鄉間公路：載著孩子的校車、後面一輛小車、遠處高架橋上的高鐵，路邊有個騎腳踏車的孩子">
   <div class="pm-fb__scrim"></div>
-  <svg class="pm-fb__logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg>
+  <svg class="pm-fb__logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg>
   <div class="pm-fb__inner">
     <div class="pm-fb__title">交通工具有年齡限制，AI 也是</div>
   </div>
@@ -1840,8 +1921,8 @@
 <!-- 170_cantor.html -->
 <!-- src:base 35 -->
 <section class="slide probe-breather d4a-big" style="background:#215A39;" data-frag="170_cantor">
-  <div class="page-label"><span class="page-label__num">19</span><span class="page-label__bar"></span><span>提問</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">19</span><span class="page-label__bar"></span><span class="">提問</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame" style="align-items:center;justify-content:center;">
     <div class="probe-breather__quote">「在數學裡，<b>提出問題的本事</b>，<br>比解出問題更值得看重。」</div>
     <div class="probe-breather__sub">康托爾 Georg Cantor · 1867 年博士答辯論題</div>
@@ -1850,8 +1931,8 @@
 <!-- 172_ask-chart.html -->
 <!-- src:base 34 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="172_ask-chart">
-  <div class="page-label"><span class="page-label__num">20</span><span class="page-label__bar"></span><span>台灣學生</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">20</span><span class="page-label__bar"></span><span class="">台灣學生</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero"><small>數學課聽不懂時會發問的比例 · 部分國家</small>不愛問問題的台灣學生</div>
     <div class="pm-main">
@@ -1882,7 +1963,7 @@
             <div class="r2-ask__c"><span class="r2-ask__n" data-anim="none">57</span><div class="r2-ask__b" style="--v:57.2"></div></div>
             <div class="r2-ask__c"><span class="r2-ask__n" data-anim="none">62</span><div class="r2-ask__b" style="--v:61.6"></div></div>
           </div>
-          <div class="r2-ask__names"><span class="tw">台灣</span><span>泰國</span><span>澳門</span><span>南韓</span><span>香港</span><span>日本</span><span>芬蘭</span><span>馬來西亞</span><span>沙烏地</span><span>挪威</span><span class="oecd">OECD</span><span>英國</span><span>德國</span><span>瑞士</span><span>奧地利</span><span>美國</span><span>新加坡</span><span>加拿大</span><span>瑞典</span><span>丹麥</span><span>以色列</span><span>冰島</span></div>
+          <div class="r2-ask__names"><span class="tw">台灣</span><span class="">泰國</span><span class="">澳門</span><span class="">南韓</span><span class="">香港</span><span class="">日本</span><span class="">芬蘭</span><span class="">馬來西亞</span><span class="">沙烏地</span><span class="">挪威</span><span class="oecd">OECD</span><span class="">英國</span><span class="">德國</span><span class="">瑞士</span><span class="">奧地利</span><span class="">美國</span><span class="">新加坡</span><span class="">加拿大</span><span class="">瑞典</span><span class="">丹麥</span><span class="">以色列</span><span class="">冰島</span></div>
           <div class="r2-ask__line"></div>
         </div>
       </div>
@@ -1893,8 +1974,8 @@
 <!-- 180_ask-ai.html -->
 <!-- src:base 35 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="180_ask-ai">
-  <div class="page-label"><span class="page-label__num">21</span><span class="page-label__bar"></span><span>自在提問</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">21</span><span class="page-label__bar"></span><span class="">自在提問</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero">AI 讓學生多了一個<b style="color:var(--green-primary)">可以自在提問</b>的對象</div>
     <div class="pm-main">
@@ -1905,28 +1986,28 @@
           <div class="r2-qa__s">全班都在看</div>
         </div>
         <div class="r2-arrow" data-anim="none">→</div>
-        <div class="pm-card pm-card--g" data-reveal>
+        <div class="pm-card pm-card--g" data-reveal="">
           <div class="r2-qa__k">對 AI 發問</div>
           <div class="r2-qa__big">想怎麼問<br>就怎麼問</div>
         </div>
       </div>
     </div>
-    <div class="pm-foot foot" data-reveal>沒有人會覺得這是個笨問題</div>
+    <div class="pm-foot foot" data-reveal="">沒有人會覺得這是個笨問題</div>
     <div class="pm-cite cite">24%：OECD, PISA 2022（台灣 23.5%）</div>
   </div>
 </section>
 <!-- 188_beyond-math.html -->
 <!-- src:base 36 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="188_beyond-math">
-  <div class="page-label"><span class="page-label__num">22</span><span class="page-label__bar"></span><span>通用能力</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">22</span><span class="page-label__bar"></span><span class="">通用能力</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero">使用AI的價值，不只是學好學科</div>
     <div class="pm-split" style="grid-template-columns:1.1fr 1fr;">
-      <div class="r2-st"><div>數學</div><div>提問力</div><div>跟著 AI 學習</div><div>新世代的通用能力</div></div>
+      <div class="r2-st"><div class="">數學</div><div class="">提問力</div><div class="">跟著 AI 學習</div><div class="">新世代的通用能力</div></div>
       <div class="r2-lines">
         <div class="pm-lead"><b>提問力</b>，<br>是使用 AI 的關鍵能力。</div>
-        <div class="pm-lead" data-reveal><b>跟著 AI 學習</b>，<br>是新世代的關鍵能力。</div>
+        <div class="pm-lead" data-reveal=""><b>跟著 AI 學習</b>，<br>是新世代的關鍵能力。</div>
       </div>
     </div>
   </div>
@@ -1934,8 +2015,8 @@
 <!-- 192_feifei.html -->
 <!-- src:base 36 -->
 <section class="slide d4a-ff" style="background:#FEF4E7;" data-frag="192_feifei">
-  <div class="page-label"><span class="page-label__num">23</span><span class="page-label__bar"></span><span>李飛飛</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">23</span><span class="page-label__bar"></span><span class="">李飛飛</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-main">
       <div class="r2-ff">
@@ -1951,7 +2032,7 @@
 <section class="slide probe-chapter" style="background:#FEF4E7;" data-frag="300_ch3">
   <div class="probe-chapter__left"><img class="pm-chap__img" src="assets/f-ch2.jpg" alt=""><div class="probe-chapter__num">02</div></div>
   <div class="probe-chapter__right">
-    <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+    <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
     <div class="probe-chapter__label">CHAPTER 02</div>
     <div class="probe-chapter__title">新文藝復興的教育</div>
   </div>
@@ -1959,8 +2040,8 @@
 <!-- 301_500-years.html -->
 <!-- 家長場：成因對照改成單一成因（知識變便宜）＋書／家教｜2026-11-20 設計提升：左右大圖卡 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="301_500-years">
-  <div class="page-label"><span class="page-label__num">25</span><span class="page-label__bar"></span><span>五百年對照</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">25</span><span class="page-label__bar"></span><span class="">五百年對照</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero"><small>同一件事，隔了五百年</small>知識突然變便宜</div>
     <div class="d2a-pair">
@@ -1974,8 +2055,8 @@
           <div class="d2a-pic__sub" data-anim="none">每年跌 2.4%，持續一百年</div>
         </div>
       </div>
-      <div class="d2a-arrow" data-anim="none">&#8594;</div>
-      <div class="d2a-pic d2a-pic--new" data-reveal>
+      <div class="d2a-arrow" data-anim="none">→</div>
+      <div class="d2a-pic d2a-pic--new" data-reveal="">
         <img class="d2a-pic__img" src="assets/f-tutor.jpg" alt="示意圖：孩子的背影坐在木書桌前，面前一台發亮的筆電像一位耐心的家教">
         <div class="d2a-pic__scrim"></div>
         <div class="d2a-pic__txt">
@@ -1992,8 +2073,8 @@
 <!-- 306_world.html -->
 <!-- 家長場新頁：印刷術之後的世界｜2026-11-20 設計提升：三張直幅圖卡 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="306_world">
-  <div class="page-label"><span class="page-label__num">26</span><span class="page-label__bar"></span><span>印刷術之後</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">26</span><span class="page-label__bar"></span><span class="">印刷術之後</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero"><small>印刷術之後</small>書變便宜之後，世界變了</div>
     <div class="d2a-trio">
@@ -2011,7 +2092,7 @@
           <div class="d2a-tall__d">有印刷機的城市，一百年內人口成長更快</div>
         </div>
       </div>
-      <div class="d2a-tall" data-reveal>
+      <div class="d2a-tall" data-reveal="">
         <div class="d2a-tall__pic"><img src="assets/d2a-copernicus-1543.jpg" alt="哥白尼《天體運行論》1543 年的日心體系圖" style="object-position:62% 45%;"></div>
         <div class="d2a-tall__txt">
           <div class="d2a-tall__row"><div class="d2a-tall__num" data-anim="none">1543</div><div class="d2a-tall__tag">科學</div></div>
@@ -2025,8 +2106,8 @@
 <!-- 307_edu.html -->
 <!-- 家長場新頁：教育怎麼變（算盤學校→特雷維索算術）｜2026-11-20 設計提升：圖版當主角＋之前／1478 對照 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="307_edu">
-  <div class="page-label"><span class="page-label__num">27</span><span class="page-label__bar"></span><span>教育的轉變</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">27</span><span class="page-label__bar"></span><span class="">教育的轉變</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero"><small>教育怎麼變</small>印刷之前：老師有書，學生沒有書</div>
     <div class="d2a-edu">
@@ -2040,7 +2121,7 @@
           <div class="d2a-before__t">商人的孩子 12–14 歲去學兩年算術</div>
         </div>
         <div class="d2a-down" aria-hidden="true"></div>
-        <div class="d2a-after" data-reveal>
+        <div class="d2a-after" data-reveal="">
           <div class="d2a-after__top"><span class="d2a-after__yr" data-anim="none">1478</span><span class="d2a-after__bk">《特雷維索算術》</span></div>
           <div class="d2a-after__t">用<b>方言</b>印行，<b>從最基礎教起</b></div>
           <div class="d2a-after__s">這種教法後來擴散到整個西歐</div>
@@ -2053,8 +2134,8 @@
 <!-- 303_polymaths.html -->
 <!-- 家長場：第一批受益者＝博學家（達文西的書）｜2026-11-20 設計提升：肖像放大＋三疊書 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="303_polymaths">
-  <div class="page-label"><span class="page-label__num">28</span><span class="page-label__bar"></span><span>博學家</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">28</span><span class="page-label__bar"></span><span class="">博學家</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero"><small>第一批受益者：博學家 polymath</small>達文西：只受過基礎教育，仰賴大量自學</div>
     <div class="d2b-dv">
@@ -2062,30 +2143,30 @@
       <div class="d2b-dv__shelf">
         <div class="d2b-stack">
           <div class="d2b-stack__n">約 40<small>本</small></div>
-          <svg class="d2b-stack__svg" data-anim="none" viewBox="0 0 150 30.0" style="height:calc(3.00*var(--u));" aria-hidden="true"><rect class="d2b-bk d2b-bk--d" x="5" y="23.1" width="124" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--e" x="11" y="15.6" width="130" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--d" x="2" y="8.1" width="142" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--c" x="2" y="0.6" width="142" height="6.3" rx="1.3"/></svg>
+          <svg class="d2b-stack__svg" data-anim="none" viewBox="0 0 150 30.0" style="height:calc(3.00*var(--u));" aria-hidden="true"><rect class="d2b-bk d2b-bk--d" x="5" y="23.1" width="124" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--e" x="11" y="15.6" width="130" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--d" x="2" y="8.1" width="142" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--c" x="2" y="0.6" width="142" height="6.3" rx="1.3"></rect></svg>
           <div class="d2b-stack__yr" data-anim="none">1495</div>
         </div>
         <div class="d2b-stack">
           <div class="d2b-stack__n">116<small>本</small></div>
-          <svg class="d2b-stack__svg" data-anim="none" viewBox="0 0 150 90.0" style="height:calc(9.00*var(--u));" aria-hidden="true"><rect class="d2b-bk d2b-bk--c" x="5" y="83.1" width="130" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--a" x="2" y="75.6" width="136" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--d" x="2" y="68.1" width="118" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--e" x="2" y="60.6" width="130" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--d" x="5" y="53.1" width="142" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--c" x="2" y="45.6" width="118" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--a" x="11" y="38.1" width="136" height="6.3" rx="1.3"/><rect class="d2b-bk__band" x="125" y="38.1" width="5" height="6.3"/><rect class="d2b-bk d2b-bk--b" x="5" y="30.6" width="118" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--b" x="11" y="23.1" width="118" height="6.3" rx="1.3"/><rect class="d2b-bk__band" x="107" y="23.1" width="5" height="6.3"/><rect class="d2b-bk d2b-bk--b" x="2" y="15.6" width="118" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--c" x="2" y="8.1" width="124" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--a" x="6" y="0.6" width="142" height="6.3" rx="1.3"/></svg>
+          <svg class="d2b-stack__svg" data-anim="none" viewBox="0 0 150 90.0" style="height:calc(9.00*var(--u));" aria-hidden="true"><rect class="d2b-bk d2b-bk--c" x="5" y="83.1" width="130" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--a" x="2" y="75.6" width="136" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--d" x="2" y="68.1" width="118" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--e" x="2" y="60.6" width="130" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--d" x="5" y="53.1" width="142" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--c" x="2" y="45.6" width="118" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--a" x="11" y="38.1" width="136" height="6.3" rx="1.3"></rect><rect class="d2b-bk__band" x="125" y="38.1" width="5" height="6.3"></rect><rect class="d2b-bk d2b-bk--b" x="5" y="30.6" width="118" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--b" x="11" y="23.1" width="118" height="6.3" rx="1.3"></rect><rect class="d2b-bk__band" x="107" y="23.1" width="5" height="6.3"></rect><rect class="d2b-bk d2b-bk--b" x="2" y="15.6" width="118" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--c" x="2" y="8.1" width="124" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--a" x="6" y="0.6" width="142" height="6.3" rx="1.3"></rect></svg>
           <div class="d2b-stack__yr" data-anim="none">1503–04</div>
         </div>
         <div class="d2b-stack d2b-stack--last">
           <div class="d2b-stack__n">200+<small>本</small></div>
-          <svg class="d2b-stack__svg" data-anim="none" viewBox="0 0 150 150.0" style="height:calc(15.00*var(--u));" aria-hidden="true"><rect class="d2b-bk d2b-bk--b" x="11" y="143.1" width="136" height="6.3" rx="1.3"/><rect class="d2b-bk__band" x="125" y="143.1" width="5" height="6.3"/><rect class="d2b-bk d2b-bk--b" x="5" y="135.6" width="136" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--c" x="11" y="128.1" width="124" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--a" x="5" y="120.6" width="142" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--d" x="11" y="113.1" width="118" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--e" x="5" y="105.6" width="130" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--d" x="2" y="98.1" width="118" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--c" x="6" y="90.6" width="142" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--a" x="5" y="83.1" width="136" height="6.3" rx="1.3"/><rect class="d2b-bk__band" x="119" y="83.1" width="5" height="6.3"/><rect class="d2b-bk d2b-bk--b" x="2" y="75.6" width="142" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--b" x="2" y="68.1" width="142" height="6.3" rx="1.3"/><rect class="d2b-bk__band" x="122" y="68.1" width="5" height="6.3"/><rect class="d2b-bk d2b-bk--b" x="2" y="60.6" width="118" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--c" x="5" y="53.1" width="124" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--a" x="2" y="45.6" width="142" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--d" x="8" y="38.1" width="136" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--e" x="5" y="30.6" width="136" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--d" x="5" y="23.1" width="142" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--c" x="11" y="15.6" width="130" height="6.3" rx="1.3"/><rect class="d2b-bk d2b-bk--a" x="2" y="8.1" width="118" height="6.3" rx="1.3"/><rect class="d2b-bk__band" x="98" y="8.1" width="5" height="6.3"/><rect class="d2b-bk d2b-bk--b" x="8" y="0.6" width="136" height="6.3" rx="1.3"/></svg>
+          <svg class="d2b-stack__svg" data-anim="none" viewBox="0 0 150 150.0" style="height:calc(15.00*var(--u));" aria-hidden="true"><rect class="d2b-bk d2b-bk--b" x="11" y="143.1" width="136" height="6.3" rx="1.3"></rect><rect class="d2b-bk__band" x="125" y="143.1" width="5" height="6.3"></rect><rect class="d2b-bk d2b-bk--b" x="5" y="135.6" width="136" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--c" x="11" y="128.1" width="124" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--a" x="5" y="120.6" width="142" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--d" x="11" y="113.1" width="118" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--e" x="5" y="105.6" width="130" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--d" x="2" y="98.1" width="118" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--c" x="6" y="90.6" width="142" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--a" x="5" y="83.1" width="136" height="6.3" rx="1.3"></rect><rect class="d2b-bk__band" x="119" y="83.1" width="5" height="6.3"></rect><rect class="d2b-bk d2b-bk--b" x="2" y="75.6" width="142" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--b" x="2" y="68.1" width="142" height="6.3" rx="1.3"></rect><rect class="d2b-bk__band" x="122" y="68.1" width="5" height="6.3"></rect><rect class="d2b-bk d2b-bk--b" x="2" y="60.6" width="118" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--c" x="5" y="53.1" width="124" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--a" x="2" y="45.6" width="142" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--d" x="8" y="38.1" width="136" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--e" x="5" y="30.6" width="136" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--d" x="5" y="23.1" width="142" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--c" x="11" y="15.6" width="130" height="6.3" rx="1.3"></rect><rect class="d2b-bk d2b-bk--a" x="2" y="8.1" width="118" height="6.3" rx="1.3"></rect><rect class="d2b-bk__band" x="98" y="8.1" width="5" height="6.3"></rect><rect class="d2b-bk d2b-bk--b" x="8" y="0.6" width="136" height="6.3" rx="1.3"></rect></svg>
           <div class="d2b-stack__yr">後來</div>
         </div>
       </div>
     </div>
-    <div class="pm-foot foot" data-reveal>博學家的興起，正好對應<b>印刷術年代知識的快速成長</b>。</div>
+    <div class="pm-foot foot" data-reveal="">博學家的興起，正好對應<b>印刷術年代知識的快速成長</b>。</div>
     <div class="pm-cite cite">Max Planck Society 2021｜Museo Galileo｜Burke, The Polymath (2020) 書介｜肖像 Public Domain</div>
   </div>
 </section>
 <!-- 310_galileo-print.html -->
 <!-- 家長場：伽利略＝反過來用印刷術擴散知識的人（2026-11-20 老師指示改用伽利略；杜勒頁移附錄） -->
 <section class="slide" style="background:#FEF4E7;" data-frag="310_galileo-print">
-  <div class="page-label"><span class="page-label__num">29</span><span class="page-label__bar"></span><span>伽利略</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">29</span><span class="page-label__bar"></span><span class="">伽利略</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero"><small>伽利略　1564–1642</small>科學之父也需要依賴印刷術</div>
     <div class="d4b-gal">
@@ -2100,7 +2181,7 @@
           </div>
         </div>
       </div>
-      <div class="d4b-gal__grp d4b-gal__grp--it" data-reveal>
+      <div class="d4b-gal__grp d4b-gal__grp--it" data-reveal="" style="">
         <div class="d4b-gal__tag d4b-gal__tag--it">後來的著作，不用拉丁文　<b>改用義大利文</b></div>
         <div class="d4b-gal__row">
           <div class="d4b-bk d4b-bk--b">
@@ -2121,34 +2202,148 @@
 <!-- 302_adoption.html -->
 <!-- 家長場：300 年＋同一把尺的技術普及（依研究筆記 5.2）｜2026-11-20 設計提升：300 年長條佔滿全寬，其餘同比例 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="302_adoption">
-  <div class="page-label"><span class="page-label__num">30</span><span class="page-label__bar"></span><span>三百年的落差</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">30</span><span class="page-label__bar"></span><span class="">三百年的落差</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero">快速的技術普及，就是教育需要達成的目標</div>
     <div class="d2b-lag">
       <div class="d2b-lag__print">
         <div class="d2b-lag__pname">印刷術 → 西北歐過半成人識字</div>
-        <div class="d2b-lag__long" data-anim="bar-w"><span class="d2b-lag__y" data-anim="none">1450</span><span class="d2b-lag__big">約 300 年</span></div>
+        <div class="d2b-lag__long anim-bar-w" data-anim="bar-w"><span class="d2b-lag__y" data-anim="none">1450</span><span class="d2b-lag__big">約 300 年</span></div>
       </div>
       <div class="d2b-lag__rule">從商業化到美國約四成</div>
       <div class="d2b-lag__rows">
-        <div class="d2b-lag__row "><i class="d2b-lag__bar" data-anim="bar-w" style="width:calc(11.47*var(--u));"></i><span class="d2b-lag__name">電力</span><span class="d2b-lag__val">40 年</span></div>
-        <div class="d2b-lag__row "><i class="d2b-lag__bar" data-anim="bar-w" style="width:calc(4.87*var(--u));"></i><span class="d2b-lag__name">個人電腦</span><span class="d2b-lag__val">17 年</span></div>
-        <div class="d2b-lag__row "><i class="d2b-lag__bar" data-anim="bar-w" style="width:calc(1.43*var(--u));"></i><span class="d2b-lag__name">網路</span><span class="d2b-lag__val">5 年</span></div>
-        <div class="d2b-lag__end" data-reveal data-anim="fade">
+        <div class="d2b-lag__row "><i class="d2b-lag__bar anim-bar-w" data-anim="bar-w" style="width:calc(11.47*var(--u));"></i><span class="d2b-lag__name">電力</span><span class="d2b-lag__val">40 年</span></div>
+        <div class="d2b-lag__row "><i class="d2b-lag__bar anim-bar-w" data-anim="bar-w" style="width:calc(4.87*var(--u));"></i><span class="d2b-lag__name">個人電腦</span><span class="d2b-lag__val">17 年</span></div>
+        <div class="d2b-lag__row "><i class="d2b-lag__bar anim-bar-w" data-anim="bar-w" style="width:calc(1.43*var(--u));"></i><span class="d2b-lag__name">網路</span><span class="d2b-lag__val">5 年</span></div>
+        <div class="d2b-lag__end" data-reveal="" data-anim="fade">
           <div class="d2b-lag__row d2b-lag__row--now"><i class="d2b-lag__bar" data-anim="bar-w" style="width:calc(0.57*var(--u));"></i><span class="d2b-lag__name">生成式 AI</span><span class="d2b-lag__val">2 年</span></div>
-          <div class="pm-foot d2b-lag__foot foot"><b>AI 沒有300年的適應期</b></div>
+          <div class="pm-foot d2b-lag__foot foot"><b class="">AI 沒有300年的適應期</b></div>
         </div>
       </div>
     </div>
     <div class="pm-cite cite">Buringh &amp; van Zanden 2009｜OWID（Comin &amp; Hobijn）：家戶擁有｜Bick, Blandin &amp; Deming 2025, NBER WP：成人用過</div>
   </div>
 </section>
+<!-- 302a_adapt-now.html -->
+<!-- 家長場 2026-12-12：轉場——AI 沒有 300 年的適應期 → 我們現在就在適應期裡 -->
+<section class="slide probe-breather" style="background:#215A39;" data-frag="302a_adapt-now">
+  <div class="page-label"><span class="page-label__num">31</span><span class="page-label__bar"></span><span class="">適應期</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
+  <div class="slide-frame" style="justify-content:center;align-items:center;">
+    <div class="probe-breather__quote">我們現在，<br><b>就在適應期裡</b></div>
+    <div class="probe-breather__sub" data-reveal="">印刷術給了社會三百年，慢慢學會用書；<br>AI 才出現兩年，每個人都還在學怎麼用它。<br>連最頂尖的數學家也是。</div>
+  </div>
+</section>
+<!-- 302b_alpoge.html -->
+<!-- 家長場 2026-12-12：〈我們還在這裡〉——和 Claude 一起證明黎曼猜想的 Alpöge -->
+<section class="slide" style="background:#FEF4E7;" data-frag="302b_alpoge">
+  <div class="page-label"><span class="page-label__num">32</span><span class="page-label__bar"></span><span class="">黎曼猜想</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
+  <div class="slide-frame">
+    <div class="pm-hero hero">懸了 167 年的黎曼猜想，他和 Claude 證出來了</div>
+    <div class="e5-pr">
+      <div class="e5-pr__pic"><img src="assets/rz-alpoge-press.jpg" alt="Levent Alpöge 穿深色西裝的半身照" style="object-position:50% 12%;"></div>
+      <div class="e5-pr__r">
+        <div class="e5-who"><div class="c3-name">Levent Alpöge</div><div class="e5-role">Anthropic 數學家，研究質數</div></div>
+        <div class="pm-quote">「Claude 在終點線前，遠遠超過了我。<br>不，Claude 是在<b>飛</b>、在<b>跳舞</b>、在<b>發光</b>。」</div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- 302c_rh-gauss.html -->
+<!-- 家長場 2026-12-12：黎曼猜想有多難＋高斯數質數（老師文章〈黎曼猜想的前傳——16歲的高斯，把質數表當課外讀物〉） -->
+<section class="slide" style="background:#FEF4E7;" data-frag="302c_rh-gauss">
+  <div class="page-label"><span class="page-label__num">33</span><span class="page-label__bar"></span><span class="">黎曼猜想有多難</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
+  <div class="slide-frame">
+    <div class="pm-hero hero">黎曼猜想，問的是質數怎麼分布</div>
+    <div class="e5-gs">
+      <div>
+        <div class="pm-fig"><img src="assets/rz-gauss-1803.jpg" alt="高斯 26 歲肖像，1803 年 Schwartz 繪" style="object-position:center 25%;"></div>
+      </div>
+      <div class="e5-gs__r">
+        <div class="pm-lead">十五、六歲的高斯，每 1,000 個數，數有幾個質數</div>
+        <div>
+          <div class="e5-bars"><div class="e5-bars__c"><span class="e5-bars__v" data-anim="none">168</span><i class="e5-bars__b" data-anim="bar" style="height:calc(7.80*var(--u));"></i></div><div class="e5-bars__c"><span class="e5-bars__v" data-anim="none">135</span><i class="e5-bars__b" data-anim="bar" style="height:calc(6.27*var(--u));"></i></div><div class="e5-bars__c"><span class="e5-bars__v" data-anim="none">127</span><i class="e5-bars__b" data-anim="bar" style="height:calc(5.90*var(--u));"></i></div><div class="e5-bars__c"><span class="e5-bars__v" data-anim="none">120</span><i class="e5-bars__b" data-anim="bar" style="height:calc(5.57*var(--u));"></i></div><div class="e5-bars__c"><span class="e5-bars__v" data-anim="none">119</span><i class="e5-bars__b" data-anim="bar" style="height:calc(5.52*var(--u));"></i></div><div class="e5-bars__c"><span class="e5-bars__v" data-anim="none">114</span><i class="e5-bars__b" data-anim="bar" style="height:calc(5.30*var(--u));"></i></div><div class="e5-bars__c"><span class="e5-bars__v" data-anim="none">117</span><i class="e5-bars__b" data-anim="bar" style="height:calc(5.43*var(--u));"></i></div><div class="e5-bars__c"><span class="e5-bars__v" data-anim="none">107</span><i class="e5-bars__b" data-anim="bar" style="height:calc(4.97*var(--u));"></i></div><div class="e5-bars__c"><span class="e5-bars__v" data-anim="none">110</span><i class="e5-bars__b" data-anim="bar" style="height:calc(5.11*var(--u));"></i></div><div class="e5-bars__c"><span class="e5-bars__v" data-anim="none">112</span><i class="e5-bars__b" data-anim="bar" style="height:calc(5.20*var(--u));"></i></div></div>
+          <div class="e5-bars__x"><span class="">1千</span><span class="">2千</span><span class="">3千</span><span class="">4千</span><span class="">5千</span><span class="">6千</span><span class="">7千</span><span class="">8千</span><span class="">9千</span><span class="">10千</span></div>
+        </div>
+        <div class="pm-text">數字越大，質數越<b>稀少</b>。但到底怎麼變少？</div>
+        <div class="e5-rh" data-reveal="" data-anim="fade" style=""><div class="pm-num" data-anim="none">167<small>年</small></div><div class="pm-text">1859 年黎曼提出猜想，到今天沒人證出來。<br>千禧年七大數學難題之一，獎金 100 萬美元。</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- 302d_masullo.html -->
+<!-- 家長場 2026-12-12：〈我們還在這裡〉——Masullo，獨自在一艘船上（滿版小船圖，gen-image 扁平風） -->
+<section class="slide pm-fb e5-boat" style="background:#FEF4E7;" data-frag="302d_masullo">
+  <img class="pm-fb__img" src="assets/f-boat.jpg" alt="扁平插畫：一個人划著小船，在一大片海上望向遠方的岸">
+  <div class="page-label"><span class="page-label__num">34</span><span class="page-label__bar"></span><span class="">獨自在一艘船上</span></div>
+  <div class="e5-boat__top">
+    <div class="e5-boat__who"><div class="pm-face"><img src="assets/rz-masullo.jpg" alt="Alessandro Masullo"></div><div class="e5-boat__name">Alessandro Masullo<small class="e5-ink">同一天公開 940 頁證明，一個人寫了近 12 年，沒有用 AI</small></div></div>
+    <div class="pm-quote">「感覺就像我<b>獨自在一艘船上</b>，橫渡了一片海洋，<br>現在望著岸。可是我越來越慢，<br>因為，實在筋疲力盡了。」</div>
+  </div>
+  <div class="e5-boat__sea" data-reveal="" data-anim="fade"><b class="">「我們還在這裡。我們還活得好好的。<br>我們哪裡也不去。」</b><span class="">Masullo．940 頁證明開頭的致謝</span></div>
+</section>
+<!-- 302e_devil-guess.html -->
+<!-- 家長場 2026-12-12：〈AI的蠢方法，和人類的直覺〉——《魔鬼的計謀》象形數字：先問家長怎麼猜 -->
+<section class="slide e5-devbg" style="background:#FEF4E7;" data-frag="302e_devil-guess">
+  <img class="e5-devbg__img" src="assets/devil-exile-bg.jpg" alt="" aria-hidden="true">
+  <div class="e5-devbg__veil" aria-hidden="true"></div>
+  <div class="page-label"><span class="page-label__num">35</span><span class="page-label__bar"></span><span class="">魔鬼的計謀</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
+  <div class="slide-frame">
+    <div class="pm-hero hero">《魔鬼的計謀》節目裡的象形數字</div>
+    <div class="pm-main">
+      <div class="e5-tiles"><div class="e5-tile e5-tile--zero"><i></i><b data-anim="none" class="">0</b></div><div class="e5-tile"><i><img src="assets/el-glyph-1.png" alt="代表 1 的符號"></i><b data-anim="none" class="">1</b></div><div class="e5-tile"><i><img src="assets/el-glyph-2.png" alt="代表 2 的符號"></i><b data-anim="none" class="">2</b></div><div class="e5-tile"><i><img src="assets/el-glyph-3.png" alt="代表 3 的符號"></i><b data-anim="none" class="">3</b></div><div class="e5-tile"><i><img src="assets/el-glyph-4.png" alt="代表 4 的符號"></i><b data-anim="none" class="">4</b></div><div class="e5-tile"><i><img src="assets/el-glyph-5.png" alt="代表 5 的符號"></i><b data-anim="none" class="">5</b></div><div class="e5-tile"><i><img src="assets/el-glyph-6.png" alt="代表 6 的符號"></i><b data-anim="none" class="">6</b></div><div class="e5-tile"><i><img src="assets/el-glyph-7.png" alt="代表 7 的符號"></i><b data-anim="none" class="">7</b></div><div class="e5-tile"><i><img src="assets/el-glyph-8.png" alt="代表 8 的符號"></i><b data-anim="none" class="">8</b></div><div class="e5-tile"><i><img src="assets/el-glyph-9.png" alt="代表 9 的符號"></i><b data-anim="none" class="">9</b></div></div>
+      <div class="e5-ask" data-reveal="" style="">這些符號是<b>怎麼設計出來的</b>？<br>你會怎麼猜？</div>
+    </div>
+  </div>
+</section>
+<!-- 302f_devil-ai.html -->
+<!-- 家長場 2026-12-12：AI 的解法——把一個符號切成九宮格，9 格＝9 個未知數 → 九元聯立方程式 -->
+<section class="slide" style="background:#FEF4E7;" data-frag="302f_devil-ai">
+  <div class="page-label"><span class="page-label__num">36</span><span class="page-label__bar"></span><span class="">AI 的解法</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
+  <div class="slide-frame">
+    <div class="pm-hero hero">AI 的解法：把每個符號切成九宮格</div>
+    <div class="e5-cut">
+      <div class="e5-cut__whole"><i role="img" aria-label="代表 5 的符號"></i><b class="">代表 5 的符號</b></div>
+      <div class="e5-cut__arrow">→</div>
+      <div class="e5-cut__wrap"><div class="e5-cut__grid" aria-hidden="true"><i style="background-position:calc(0*var(--u)) calc(0*var(--u));"><span class="">a</span></i><i style="background-position:calc(-6*var(--u)) calc(0*var(--u));"><span class="">b</span></i><i style="background-position:calc(-12*var(--u)) calc(0*var(--u));"><span class="">c</span></i><i style="background-position:calc(0*var(--u)) calc(-6*var(--u));"><span class="">d</span></i><i style="background-position:calc(-6*var(--u)) calc(-6*var(--u));"><span class="">e</span></i><i style="background-position:calc(-12*var(--u)) calc(-6*var(--u));"><span class="">f</span></i><i style="background-position:calc(0*var(--u)) calc(-12*var(--u));"><span class="">g</span></i><i style="background-position:calc(-6*var(--u)) calc(-12*var(--u));"><span class="">h</span></i><i style="background-position:calc(-12*var(--u)) calc(-12*var(--u));"><span class="">i</span></i></div><div class="e5-cut__lab">切成 9 格</div></div>
+      <div class="e5-cut__r">
+        <div class="pm-lead">每一格是一個未知數 <b>a～i</b></div>
+        <div class="pm-lead">9 個符號，列出 9 條方程式</div>
+        <div class="pm-foot foot" data-reveal="" data-anim="fade" style="font-size: calc(3.2*var(--u));"><b class="pm-red">九元聯立方程式！</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- 302g_ellenberg.html -->
+<!-- 家長場 2026-12-12：〈AI的蠢方法，和人類的直覺〉——Jordan Ellenberg：AI 走了一條數學家不會走的路 -->
+<section class="slide" style="background:#FEF4E7;" data-frag="302g_ellenberg">
+  <div class="page-label"><span class="page-label__num">37</span><span class="page-label__bar"></span><span class="">數學家的直覺</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
+  <div class="slide-frame">
+    <div class="pm-hero hero">AI 走了一條數學家不會走的路</div>
+    <div class="e5-pr">
+      <div class="e5-pr__pic e5-pr__pic--tall"><img src="assets/el-ellenberg-lake.jpg" alt="Jordan Ellenberg 在麥迪遜湖邊的半身照" style="object-position:center 20%;"></div>
+      <div class="e5-pr__r">
+        <div class="e5-el__head">
+          <div class="e5-who"><div class="c3-name">Jordan Ellenberg</div><div class="e5-role">數學家．《數學教你不犯錯》作者</div></div>
+          <div class="e5-el__books"><img src="assets/el-book-1.jpg" alt="《數學教你不犯錯》上冊書封"><img src="assets/el-book-2.jpg" alt="《數學教你不犯錯》下冊書封"></div>
+        </div>
+        <div class="pm-quote">「它用到的技巧，我很熟、也用過很多次。<br>但我<b>絕對想不到</b>可以這樣用。」</div>
+        <div class="pm-foot foot" data-reveal="" data-anim="fade" style="">AI 會走一條你其實也知道，<br>卻從沒進入<b>直覺守備範圍</b>的路。</div>
+      </div>
+    </div>
+  </div>
+</section>
 <!-- 318_who-says.html -->
 <!-- old:32 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="318_who-says">
-  <div class="page-label"><span class="page-label__num">31</span><span class="page-label__bar"></span><span>誰在說新文藝復興</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">38</span><span class="page-label__bar"></span><span class="">誰在說新文藝復興</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero">所有人都在說，但沒有人在說怎麼教</div>
     <div class="pm-main">
@@ -2166,7 +2361,7 @@
           <div class="d2c-say__by"><div class="pm-face d2c-say__face"><img src="assets/c4p-altman.jpg" alt="Sam Altman 肖像" style="object-position:center 20%;"></div><div><div class="d2c-say__w">Altman</div><div class="d2c-say__o">OPENAI</div></div></div>
         </div>
       </div>
-      <div class="c3-gap d2c-gap" data-reveal>
+      <div class="c3-gap d2c-gap" data-reveal="" style="">
         <div class="c3-gap__s">AI 讓科學家更快</div>
         <div class="c3-gap__x">中間？</div>
         <div class="c3-gap__s">培養未來的博學家</div>
@@ -2178,19 +2373,19 @@
 <!-- 328_hassabis-line.html -->
 <!-- old:34 -->
 <section class="slide d3-line" style="background:#FEF4E7;" data-frag="328_hassabis-line">
-  <div class="page-label"><span class="page-label__num">32</span><span class="page-label__bar"></span><span>從 4 歲到諾貝爾獎</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">39</span><span class="page-label__bar"></span><span class="">從 4 歲到諾貝爾獎</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero">從4歲到諾貝爾獎</div>
     <div class="pm-main" style="gap:calc(4*var(--u));">
-      <div style="display:flex;align-items:center;gap:calc(2.4*var(--u));"><div class="pm-face" style="width:calc(11*var(--u));"><img src="assets/c4p-hassabis.jpg" alt="Demis Hassabis 肖像" style="object-position:center 20%;"></div><div><div class="c3-name">Demis Hassabis</div><div class="pm-text pm-dim">DeepMind 創辦人</div></div><figure class="d3-line__book"><img src="assets/c4-infinity-machine.jpg" alt="Sebastian Mallaby《The Infinity Machine》書封"><figcaption data-anim="none">《The Infinity Machine》2026</figcaption></figure></div>
-      <div class="c3-chain anim-stagger">
-        <div class="c3-chain__i"><b>4 歲</b><span>下棋</span></div>
-        <div class="c3-chain__i"><b>13 歲</b><span>Elo 2300</span></div>
-        <div class="c3-chain__i"><b>17 歲</b><span>做遊戲</span></div>
-        <div class="c3-chain__i"><b>劍橋</b><span>資工</span></div>
-        <div class="c3-chain__i"><b>UCL</b><span>神經科學</span></div>
-        <div class="c3-chain__i c3-chain__i--peak"><b>2024</b><span>諾貝爾獎</span></div>
+      <div style="display: flex; align-items: center; gap: calc(2.4*var(--u));"><div class="pm-face" style="width:calc(11*var(--u));"><img src="assets/c4p-hassabis.jpg" alt="Demis Hassabis 肖像" style="object-position:center 20%;"></div><div><div class="c3-name">Demis Hassabis</div><div class="pm-text pm-dim">DeepMind 創辦人</div></div><figure class="d3-line__book"><img src="assets/c4-infinity-machine.jpg" alt="Sebastian Mallaby《The Infinity Machine》書封"><figcaption data-anim="none" class="">《The Infinity Machine》2026</figcaption></figure></div>
+      <div class="c3-chain">
+        <div class="c3-chain__i"><b class="">4 歲</b><span class="">下棋</span></div>
+        <div class="c3-chain__i"><b class="">13 歲</b><span class="">Elo 2300</span></div>
+        <div class="c3-chain__i"><b class="">17 歲</b><span class="">做遊戲</span></div>
+        <div class="c3-chain__i"><b class="">劍橋</b><span class="">資工</span></div>
+        <div class="c3-chain__i"><b class="">UCL</b><span class="">神經科學</span></div>
+        <div class="c3-chain__i c3-chain__i--peak"><b class="">2024</b><span class="">諾貝爾獎</span></div>
       </div>
     </div>
     <div class="pm-cite cite">肖像 Wikimedia Commons：© C. Michel, CC BY-SA 4.0｜書封 © 出版社</div>
@@ -2199,8 +2394,8 @@
 <!-- 330_polymath-word.html -->
 <!-- old:34 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="330_polymath-word">
-  <div class="page-label"><span class="page-label__num">33</span><span class="page-label__bar"></span><span>他自己說 polymath</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">40</span><span class="page-label__bar"></span><span class="">他自己說 polymath</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero">他自己用了博學家（polymath）這個字</div>
     <div class="pm-split c3-stage c3-stage--solo">
@@ -2208,7 +2403,7 @@
         <div class="pm-fig"><img src="assets/c4-hassabis-nobel.jpg" alt="Hassabis 站在瑞典皇家科學院的講台後面演講，講台上有 KUNGL. VETENSKAPSAKADEMIEN 銘牌"></div>
         <div class="pm-cap">2024.12．斯德哥爾摩．瑞典皇家科學院</div>
       </div>
-      <div class="pm-col" style="justify-content:center;">
+      <div class="pm-col" style="justify-content: center;">
         <div class="c3-said c3-said--lg">
           <div class="pm-label">談自己</div>
           <div class="pm-text">「相當程度的通才、<b>某種意義上的博學家</b>，而且至少在兩個領域有很深的理解……極其值得。」</div>
@@ -2221,19 +2416,19 @@
 <!-- 304_nobel-hobbies.html -->
 <!-- old:29 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="304_nobel-hobbies">
-  <div class="page-label"><span class="page-label__num">34</span><span class="page-label__bar"></span><span>諾貝爾得主的嗜好</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">41</span><span class="page-label__bar"></span><span class="">諾貝爾得主的嗜好</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero"><small>跨領域到底有沒有用</small>愈頂尖的科學家，愈文青</div>
     <div class="pm-main" style="gap:calc(1.4*var(--u));">
       <div class="pm-bars c3-bars c3-bars--lg">
-        <div class="pm-bars__l">表演</div><div class="pm-bars__t"><div class="pm-bars__b pm-bars__b--red anim-bar" style="width:100%"></div></div><div class="pm-bars__v pm-red">22 倍</div>
-        <div class="pm-bars__l">寫作</div><div class="pm-bars__t"><div class="pm-bars__b anim-bar" style="width:55%;--anim-delay:.1s"></div></div><div class="pm-bars__v">12 倍</div>
-        <div class="pm-bars__l">工藝</div><div class="pm-bars__t"><div class="pm-bars__b anim-bar" style="width:34%;--anim-delay:.2s"></div></div><div class="pm-bars__v">7.5 倍</div>
-        <div class="pm-bars__l">視覺藝術</div><div class="pm-bars__t"><div class="pm-bars__b anim-bar" style="width:32%;--anim-delay:.3s"></div></div><div class="pm-bars__v">7 倍</div>
-        <div class="pm-bars__l">音樂</div><div class="pm-bars__t"><div class="pm-bars__b anim-bar" style="width:9%;--anim-delay:.4s"></div></div><div class="pm-bars__v">2 倍</div>
+        <div class="pm-bars__l">表演</div><div class="pm-bars__t"><div class="pm-bars__b pm-bars__b--red" style="width:100%"></div></div><div class="pm-bars__v pm-red">22 倍</div>
+        <div class="pm-bars__l">寫作</div><div class="pm-bars__t"><div class="pm-bars__b" style="width: 55%;"></div></div><div class="pm-bars__v">12 倍</div>
+        <div class="pm-bars__l">工藝</div><div class="pm-bars__t"><div class="pm-bars__b" style="width: 34%;"></div></div><div class="pm-bars__v">7.5 倍</div>
+        <div class="pm-bars__l">視覺藝術</div><div class="pm-bars__t"><div class="pm-bars__b" style="width: 32%;"></div></div><div class="pm-bars__v">7 倍</div>
+        <div class="pm-bars__l">音樂</div><div class="pm-bars__t"><div class="pm-bars__b" style="width: 9%;"></div></div><div class="pm-bars__v">2 倍</div>
       </div>
-      <div class="pm-band" data-reveal>不是「科學家都比較文青」，是在科學家裡面，<b>愈頂尖的愈文青</b>。<small>對照組之間，通通沒有顯著差異</small></div>
+      <div class="pm-band" data-reveal="">不是「科學家都比較文青」，是在科學家裡面，<b>愈頂尖的愈文青</b>。<small>對照組之間，通通沒有顯著差異</small></div>
     </div>
     <div class="pm-cite cite">Root-Bernstein et al. (2008), <i>J. Psych. Sci. Tech.</i> 1(2)</div>
   </div>
@@ -2241,25 +2436,25 @@
 <!-- 308_cajal.html -->
 <!-- old:30 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="308_cajal">
-  <div class="page-label"><span class="page-label__num">35</span><span class="page-label__bar"></span><span class="is-cleared"></span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">42</span><span class="page-label__bar"></span><span></span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero">諾貝爾醫學獎＋畫家＋作家</div>
     <div class="pm-split c3-cajal">
       <div>
         <div class="pm-fig"><img src="assets/c4-cajal.jpg" alt="卡哈爾親筆神經細胞手繪原稿，紙張泛黃、右下角有卡哈爾博物館印章"></div>
-        <div class="c3-moonref"><img src="assets/c2-moon-top.jpg" alt="伽利略《星際信使》中的月面蝕刻，明暗界線呈鋸齒狀"><div class="pm-text"><b>伽利略的月亮</b></div></div>
+        <div class="c3-moonref"><img src="assets/c2-moon-top.jpg" alt="伽利略《星際信使》中的月面蝕刻，明暗界線呈鋸齒狀"><div class="pm-text"><b class="">伽利略的月亮</b></div></div>
       </div>
-      <div class="pm-col" style="gap:calc(1.1*var(--u));">
+      <div class="pm-col" style="gap: calc(1.1*var(--u));">
         <div>
           <div class="c3-name">卡哈爾</div>
           <div class="pm-text pm-dim">1906 年諾貝爾生理醫學獎</div>
         </div>
         <ul class="pm-list">
-          <li>本來想當畫家，父親把他勸去唸醫</li>
-          <li>三千張神經細胞手繪，在美國五間<b style="color:var(--green-primary)">美術館</b>展出</li>
+          <li class="">本來想當畫家，父親把他勸去唸醫</li>
+          <li class="">三千張神經細胞手繪，在美國五間<b style="color:var(--green-primary)">美術館</b>展出</li>
         </ul>
-        <div class="pm-card c3-book" data-reveal>
+        <div class="pm-card c3-book" data-reveal="">
           <img src="assets/c4-cajal-book.jpg" alt="《Cuentos de vacaciones》1905 年初版書名頁，馬德里 Fortanet 印刷所">
           <div class="pm-text">筆名「<b>細菌博士</b>」<br>出版過五篇科幻小說</div>
         </div>
@@ -2271,19 +2466,19 @@
 <!-- 312_athletes.html -->
 <!-- old:31 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="312_athletes">
-  <div class="page-label"><span class="page-label__num">36</span><span class="page-label__bar"></span><span>早期進步比較慢</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">43</span><span class="page-label__bar"></span><span class="">早期進步比較慢</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero"><small>51 份研究 · 6,096 名運動員</small>早期進步慢，不是落後，是不同的軌跡</div>
     <div class="pm-main">
       <table class="pm-table c3-tbl c3-tbl--lg d2c-tbl">
         <thead><tr><th></th><th class="c3-w">世界級</th><th class="c3-n">國家級</th></tr></thead>
-        <tbody class="anim-rows">
-          <tr><td>童年運動種類</td><td class="c3-w">更多</td><td class="c3-n">較少</td></tr>
-          <tr><td>開始主項年齡</td><td class="c3-w">更晚</td><td class="c3-n">較早</td></tr>
-          <tr><td>青少年期主項練習量</td><td class="c3-w">更少</td><td class="c3-n">更多</td></tr>
-          <tr class="c3-key"><td>早期進步</td><td class="c3-w">更慢</td><td class="c3-n">更快</td></tr>
-          <tr class="c3-key"><td>青少年期成績</td><td class="c3-w">較差</td><td class="c3-n">較好</td></tr>
+        <tbody>
+          <tr><td class="">童年運動種類</td><td class="c3-w">更多</td><td class="c3-n">較少</td></tr>
+          <tr><td class="">開始主項年齡</td><td class="c3-w">更晚</td><td class="c3-n">較早</td></tr>
+          <tr><td class="">青少年期主項練習量</td><td class="c3-w">更少</td><td class="c3-n">更多</td></tr>
+          <tr class="c3-key"><td class="">早期進步</td><td class="c3-w">更慢</td><td class="c3-n">更快</td></tr>
+          <tr class="c3-key"><td class="">青少年期成績</td><td class="c3-w">較差</td><td class="c3-n">較好</td></tr>
         </tbody>
       </table>
     </div>
@@ -2293,20 +2488,20 @@
 <!-- 329_burke-arc.html -->
 <!-- 家長場新頁：Burke「先擴散、後分工」的弧線（2026-11-20） -->
 <section class="slide" style="background:#FEF4E7;" data-frag="329_burke-arc">
-  <div class="page-label"><span class="page-label__num">37</span><span class="page-label__bar"></span><span>博學家的興衰</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">44</span><span class="page-label__bar"></span><span class="">博學家的興衰</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero"><small>Burke《The Polymath》</small>知識變多之後：先出現博學家，後來再細分出專家</div>
     <div class="d2b-arc">
       <div class="d2b-arc__plot">
         <svg class="d2b-arc__svg" viewBox="0 0 860 210" aria-hidden="true">
-          <path class="d2b-arc__fill" data-anim="none" d="M0,186 C120,172 205,34 322,30 C440,26 455,168 537,176 L648,180 L648,210 L0,210 Z"/>
-          <line class="d2b-arc__base" x1="0" y1="209" x2="860" y2="209"/>
-          <path class="d2b-arc__line" d="M0,186 C120,172 205,34 322,30 C440,26 455,168 537,176 L648,180"/>
-          <path class="d2b-arc__dash" stroke-dasharray="10 9" d="M648,180 C720,178 778,118 836,52"/>
-          <circle class="d2b-arc__dot" cx="107" cy="150" r="7"/>
-          <circle class="d2b-arc__dot d2b-arc__dot--peak" cx="322" cy="30" r="10"/>
-          <circle class="d2b-arc__dot d2b-arc__dot--low" cx="537" cy="176" r="7"/>
+          <path class="d2b-arc__fill" data-anim="none" d="M0,186 C120,172 205,34 322,30 C440,26 455,168 537,176 L648,180 L648,210 L0,210 Z"></path>
+          <line class="d2b-arc__base" x1="0" y1="209" x2="860" y2="209"></line>
+          <path class="d2b-arc__line" d="M0,186 C120,172 205,34 322,30 C440,26 455,168 537,176 L648,180"></path>
+          <path class="d2b-arc__dash" stroke-dasharray="10 9" d="M648,180 C720,178 778,118 836,52"></path>
+          <circle class="d2b-arc__dot" cx="107" cy="150" r="7"></circle>
+          <circle class="d2b-arc__dot d2b-arc__dot--peak" cx="322" cy="30" r="10"></circle>
+          <circle class="d2b-arc__dot d2b-arc__dot--low" cx="537" cy="176" r="7"></circle>
         </svg>
         <div class="d2b-arc__q" data-anim="none">？</div>
       </div>
@@ -2314,7 +2509,7 @@
         <div class="d2b-era"><div class="d2b-era__yr" data-anim="none">1400–1600</div><div class="d2b-era__t">「文藝復興人」的時代</div></div>
         <div class="d2b-era d2b-era--peak"><div class="d2b-era__yr" data-anim="none">1600–1700</div><div class="d2b-era__t">博學家的高峰</div></div>
         <div class="d2b-era d2b-era--low"><div class="d2b-era__yr" data-anim="none">1850–2000</div><div class="d2b-era__t">分科的時代</div></div>
-        <div class="d2b-era d2b-era--now"><div class="d2b-era__yr" data-anim="none">2022–</div><div class="d2b-era__t" data-reveal>AI 讓跨領域的<br>成本再降一次</div></div>
+        <div class="d2b-era d2b-era--now"><div class="d2b-era__yr" data-anim="none">2022–</div><div class="d2b-era__t" data-reveal="">AI 讓跨領域的<br>成本再降一次</div></div>
       </div>
     </div>
     <div class="pm-cite cite">Burke, The Polymath (2020)｜Hoyte-West 2022 書評</div>
@@ -2323,25 +2518,25 @@
 <!-- 331_polymath-edu.html -->
 <!-- old:34（330 拆出：談教育） -->
 <section class="slide probe-breather" style="background:#215A39;" data-frag="331_polymath-edu">
-  <div class="page-label"><span class="page-label__num">38</span><span class="page-label__bar"></span><span>他自己說 polymath</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">45</span><span class="page-label__bar"></span><span class="">他自己說 polymath</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame" style="justify-content:center;align-items:center;">
-    <div class="probe-breather__quote" style="max-width:none;">「他們該學可遷移的技能……<br><b>通用的訓練，而不是分科的訓練，</b><br>而分科訓練差不多就是<br>過去一個世紀學校教育的歷史。」</div>
+    <div class="probe-breather__quote" style="max-width: none;">「他們該學可遷移的技能……<br><b>通用的訓練，而不是分科的訓練，</b><br>而分科訓練差不多就是<br>過去一個世紀學校教育的歷史。」</div>
     <div class="probe-breather__sub">Demis Hassabis 談教育，諾貝爾化學獎得主訪談</div>
-    <div class="pm-cite is-cleared cite"></div>
+    <div class="pm-cite cite"></div>
   </div>
 </section>
 <!-- 960_vx-hassabis-video.html -->
 <!-- vx：Hassabis RSA 2026-09-11 談教育，原片 57:51–結尾（老師 2026-11-20：先放附錄） -->
 <section class="slide probe-photo pm-fb vx-full" style="background:#000;" data-frag="960_vx-hassabis-video">
-  <video class="vx-video vx-full__video" data-anim="none" controls preload="metadata" playsinline poster="assets/vx-hassabis-rsa-poster.jpg">
+  <video class="vx-video vx-full__video" data-anim="none" controls="" preload="metadata" playsinline="" poster="assets/vx-hassabis-rsa-poster.jpg">
     <source src="assets/vx-hassabis-rsa-education.mp4" type="video/mp4">
-    <track kind="subtitles" srclang="zh-Hant" label="中文" src="assets/vx-hassabis-rsa-education.zh-Hant.vtt" default>
+    <track kind="subtitles" srclang="zh-Hant" label="中文" src="assets/vx-hassabis-rsa-education.zh-Hant.vtt" default="">
     <track kind="subtitles" srclang="en" label="English" src="assets/vx-hassabis-rsa-education.en.vtt">
   </video>
   <div class="vx-full__cap pm-cite cite">Hassabis 談教育｜RSA Albert Medal 對談，<span data-anim="none">2026-09-11</span>｜原片 <span data-anim="none">57:51–1:02:53</span>｜影音 © Royal Society of Arts；中文字幕為自譯</div>
   <script src="assets/vx-hassabis-rsa-education.subs.js"></script>
-  <script>
+  <script class="">
   /* vx 影片頁：只管這一頁的 <video>，不動 presenter.js
      1. 點影片／控制列不翻頁；影片有焦點時空白鍵＝播放／暫停（←／→ 照常翻頁）
      2. 離開這頁自動暫停、交出焦點
@@ -2350,6 +2545,9 @@
     var me = document.currentScript, slide = me && me.closest('section');
     var v = slide && slide.querySelector('video.vx-video');
     if (!v || v.__vx) return; v.__vx = 1;
+    /* 老師 2026-11-21：這段用 1.2 倍速播（字幕跟著影片時間走，不會跑掉；控制列仍可手動改速度） */
+    var RATE = 1.2; v.defaultPlaybackRate = RATE; v.playbackRate = RATE;
+    v.addEventListener('loadedmetadata', function () { v.playbackRate = RATE; });
     v.addEventListener('click', function (e) { e.stopPropagation(); });
     v.addEventListener('keydown', function (e) {
       if (e.key !== ' ' || !slide.classList.contains('active')) return;
@@ -2378,7 +2576,7 @@
 <section class="slide probe-chapter" style="background:#FEF4E7;" data-frag="400_ch4">
   <div class="probe-chapter__left"><img class="pm-chap__img" src="assets/f-ch3.jpg" alt="晨光工作坊：長木桌上並置畫筆顏料罐、黃銅齒輪與圓規、小望遠鏡、摺紙多面體與一台發亮的筆電，幾個孩子圍著一起動手做"><div class="probe-chapter__num">03</div></div>
   <div class="probe-chapter__right">
-    <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+    <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
     <div class="probe-chapter__label">CHAPTER 03</div>
     <div class="probe-chapter__title">實體互動的價值</div>
   </div>
@@ -2387,8 +2585,8 @@
 <!-- 402_then-what.html -->
 <!-- 家長場：第二章接第三章的提問 -->
 <section class="slide probe-breather" style="background:#215A39;" data-frag="402_then-what">
-  <div class="page-label"><span class="page-label__num">41</span><span class="page-label__bar"></span><span>提問</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">48</span><span class="page-label__bar"></span><span class="">提問</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame" style="justify-content:center;align-items:center;">
     <div class="probe-breather__quote">AI 能當家教、能教知識之後，<br><b>爸媽跟老師</b>還要做什麼？</div>
   </div>
@@ -2396,8 +2594,8 @@
 <!-- 444_reading-duel.html -->
 <!-- src:知識分享會 P38｜2026-11-20 版面提升：左右兩張大圖卡（AI／爸媽） -->
 <section class="slide" style="background:#FEF4E7;" data-frag="444_reading-duel">
-  <div class="page-label"><span class="page-label__num">42</span><span class="page-label__bar"></span><span>陪讀對決</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">49</span><span class="page-label__bar"></span><span class="">陪讀對決</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero">AI vs. 父母的陪讀大對決</div>
     <div class="d4c-duel">
@@ -2405,14 +2603,14 @@
         <div class="d4c-q__k">兩組在同樣的時機，拿到同樣的題目</div>
         <div class="d4c-q__q">「小橡樹在水裡看起來是什麼樣子？」</div>
       </div>
-      <div class="d4c-diff" data-reveal><span class="pm-pill">唯一的差別</span><span class="d4c-diff__t">孩子答完之後</span></div>
+      <div class="d4c-diff" data-reveal=""><span class="pm-pill">唯一的差別</span><span class="d4c-diff__t">孩子答完之後</span></div>
       <div class="d4c-pair">
         <div class="d4c-card" data-credit="示意圖為 AI 生成">
           <img class="d4c-card__img" src="assets/f-readai.jpg" alt="示意圖：孩子一個人坐在沙發上，專心看著手上發亮的平板，畫面是一棵水邊的小橡樹">
           <div class="d4c-card__scrim"></div>
           <div class="d4c-card__txt">
             <div class="d4c-card__g">AI</div>
-            <div class="d4c-card__s" data-reveal>再追問<b>最多三層</b></div>
+            <div class="d4c-card__s" data-reveal="">再追問<b>最多三層</b></div>
           </div>
         </div>
         <div class="d4c-card d4c-card--pa" data-credit="示意圖為 AI 生成">
@@ -2420,7 +2618,7 @@
           <div class="d4c-card__scrim"></div>
           <div class="d4c-card__txt">
             <div class="d4c-card__g">爸媽</div>
-            <div class="d4c-card__s" data-reveal>只被指示「鼓勵追問」，<br>各有各的方式</div>
+            <div class="d4c-card__s" data-reveal="">只被指示「鼓勵追問」，<br>各有各的方式</div>
           </div>
         </div>
       </div>
@@ -2431,8 +2629,8 @@
 <!-- 448_three-measures.html -->
 <!-- src:知識分享會 P39｜2026-11-20 版面提升：三張指標卡，數字當主角，爸媽領先那張是亮點 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="448_three-measures">
-  <div class="page-label"><span class="page-label__num">43</span><span class="page-label__bar"></span><span>三項對照</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">50</span><span class="page-label__bar"></span><span class="">三項對照</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero">AI 讓孩子更專注，爸媽讓孩子更愛講</div>
     <div class="d4c-tri">
@@ -2452,7 +2650,7 @@
           </div>
         </div>
       </div>
-      <div class="d4c-grp d4c-grp--pa" data-reveal>
+      <div class="d4c-grp d4c-grp--pa" data-reveal="">
         <div class="d4c-grp__lead">爸媽領先</div>
         <div class="d4c-grp__cards">
           <div class="d4c-m d4c-m--pa">
@@ -2469,8 +2667,8 @@
 <!-- 452_bond.html -->
 <!-- src:知識分享會 P40｜2026-11-20 版面提升：親子共讀大圖＋五個觀察 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="452_bond">
-  <div class="page-label"><span class="page-label__num">44</span><span class="page-label__bar"></span><span>跟爸媽讀的孩子</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">51</span><span class="page-label__bar"></span><span class="">跟爸媽讀的孩子</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero">親子的情感連結無可取代</div>
     <div class="d4c-bond">
@@ -2483,7 +2681,7 @@
         <div class="d4c-bond__i"><span class="d4c-bond__n" data-anim="none">05</span><span class="d4c-bond__t">看著爸媽笑</span></div>
       </div>
     </div>
-    <div class="pm-band d4c-bond__band" data-reveal>不管到了幾歲，都需要彼此的關心照顧，<b>只是形式不斷地轉換</b>。</div>
+    <div class="pm-band d4c-bond__band" data-reveal="">不管到了幾歲，都需要彼此的關心照顧，<b>只是形式不斷地轉換</b>。</div>
     <div class="pm-cite cite">Xiao et al. (2025), BJET 56(5)：研究者的觀察紀錄</div>
   </div>
 </section>
@@ -2495,14 +2693,14 @@
   <div class="p4-close__txt">
     <div class="p4-close__t">好的 AI<br>讓孩子<b>學習知識</b>，<br>讓父母<b>專注陪伴</b></div>
   </div>
-  <svg class="p4-close__logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg>
+  <svg class="p4-close__logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg>
   <div class="p4-close__credit">示意圖為 AI 生成</div>
 </section>
 <!-- 900_appendix.html -->
 <section class="slide probe-chapter" style="background:#FEF4E7;" data-frag="900_appendix">
   <div class="probe-chapter__left"><div class="probe-chapter__num" data-anim="none">A</div></div>
   <div class="probe-chapter__right">
-    <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+    <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
     <div class="probe-chapter__label">APPENDIX</div>
     <div class="probe-chapter__title">附錄</div>
   </div>
@@ -2510,8 +2708,8 @@
 <!-- 322_hassabis-13.html -->
 <!-- old:33 -->
 <section class="slide" style="background:#FEF4E7;" data-frag="322_hassabis-13">
-  <div class="page-label"><span class="page-label__num">47</span><span class="page-label__bar"></span><span>Hassabis 的機會成本</span></div>
-  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"/></svg></div>
+  <div class="page-label"><span class="page-label__num">54</span><span class="page-label__bar"></span><span class="">Hassabis 的機會成本</span></div>
+  <div class="brand-footer"><svg class="brand-logo" viewBox="0 0 162.16 45.83" role="img" aria-label="數感實驗室"><use href="#nl-logo"></use></svg></div>
   <div class="slide-frame">
     <div class="pm-hero hero"><small>DEMIS HASSABIS</small>13歲那年，他自問</div>
     <div class="pm-split c3-ask">
@@ -2519,12 +2717,12 @@
         <div class="c3-bookfig"><img src="assets/c4-infinity-machine.jpg" alt="Sebastian Mallaby《The Infinity Machine》書封：Hassabis 本人的肖像被拉成模糊的橫向殘影"></div>
         <div class="pm-cap">《The Infinity Machine》2026</div>
       </div>
-      <div class="pm-col" style="gap:calc(2.4*var(--u));">
+      <div class="pm-col" style="gap: calc(2.4*var(--u));">
         <div>
           <div class="c3-shout">「這樣用掉這些腦力，<br>真的值得嗎？」</div>
           <div class="pm-text pm-dim" style="margin-top:calc(1*var(--u));">一場10小時後落敗的棋局</div>
         </div>
-        <div class="pm-quote" data-reveal style="font-size:calc(2.4*var(--u));">「<b>我在棋上愈專精，它就</b>……<br>那對一整個人生來說，太窄了。」</div>
+        <div class="pm-quote" data-reveal="" style="font-size:calc(2.4*var(--u));">「<b>我在棋上愈專精，它就</b>……<br>那對一整個人生來說，太窄了。」</div>
       </div>
     </div>
     <div class="pm-cite cite">Hassabis 訪談｜書封 © 出版社</div>
@@ -2532,7 +2730,16 @@
 </section>
 
 </div>
-<script src="presenter.js"></script>
+
+<script id="deck-edits" type="application/json">{
+ "deck": "AI 時代，孩子要學什麼？｜賴以威",
+ "saved": "2026-12-12T00:37:53.436Z",
+ "rev": 1,
+ "edits": {
+  "318_who-says:1": "往好的方面看：AI時代的文藝復興"
+ }
+}</script><script src="presenter.js"></script>
 <script src="slide-audit.js"></script>
-</body>
-</html>
+
+
+</body></html>
